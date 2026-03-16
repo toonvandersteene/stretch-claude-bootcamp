@@ -1,6 +1,6 @@
 # Session 3 — Claude Code + Terminal
 
-**Duration:** 45 minutes
+**Duration:** 50 minutes
 **Format:** Install walkthrough + hands-on growth tasks
 **What you need:** Laptop with Terminal access, internet connection
 
@@ -14,7 +14,7 @@ Last week: everyone can write good prompts with RTCF.
 
 ---
 
-## Concept + Demo (8 min)
+## Concept + Demo (13 min)
 
 ### What is Claude Code
 
@@ -61,6 +61,39 @@ That is enough. Claude Code handles the rest.
 
 **Facilitator note:** use a real (anonymized) dataset. Show that Claude Code reads the file, processes it, and writes output — all from one conversation.
 
+### Plan mode — think before you build
+
+Before asking Claude Code to build something complex, press **Shift+Tab** (or type `/plan`). This enters Plan mode:
+- Claude outlines what it will do before doing it
+- You review the plan, adjust if needed, then approve
+- Saves time, tokens, and prevents rework
+
+**This is Principle 7: Start with a Plan.**
+
+Demo: type a complex request, press Shift+Tab, show the plan Claude proposes. Then approve it and let it execute.
+
+### Context management — keep your sessions clean
+
+Two commands you'll use regularly:
+
+| Command | When to use | What it does |
+|---------|-------------|-------------|
+| `/clear` | Switching to a different task | Wipes the conversation, fresh start |
+| `/compact` | Conversation is getting long but you're still on the same task | Compresses context, keeps working |
+
+**This is Principle 8: Start with a Clean Slate.** Long conversations accumulate noise. Reset when you notice Claude forgetting things or giving weird outputs.
+
+### Token cost awareness
+
+Claude Code uses tokens (think of them as units of processing). More complex tasks = more tokens = more cost.
+
+**Rules of thumb:**
+- Use `/plan` before big builds — planning is cheaper than rebuilding
+- Use `/clear` when you switch tasks — don't carry irrelevant context
+- Simple tasks (drafting a brief, analyzing a table) cost very little
+- Complex multi-step tasks (building skills, generating many files) cost more
+- Your team/company covers the cost, but be mindful — treat it like you would a shared budget
+
 ---
 
 ## Guided Exercise (15 min) — Install + First Growth Task
@@ -106,6 +139,12 @@ Once Claude Code is running, try ONE of these:
 2. **Content generation:** "Draft a 5-email cold outreach sequence for [describe your ICP] and save it to a file called outreach-sequence.md"
 3. **Brief writing:** "I have this hypothesis: [describe it]. Generate an experiment brief and save it to a file"
 
+### Try Plan mode
+
+Pick one of the tasks above. Before asking Claude to do it, press **Shift+Tab** to enter Plan mode. Read the plan Claude proposes. Then approve it and let it run.
+
+Notice: the plan shows you what Claude will do before it does it. This is your safety net.
+
 ### If install fails
 
 Facilitator troubleshoots live. Common fixes:
@@ -124,6 +163,8 @@ Try 3 different growth tasks in Claude Code:
 1. **Landing page copy:** "Draft landing page copy for a client's lead magnet about [topic]. Save it to a file."
 2. **Funnel analysis:** "Here is a pirate funnel: [paste numbers]. Analyze it and identify the weakest conversion step."
 3. **Channel mix:** "Generate a channel mix recommendation for a [budget] budget targeting [ICP]."
+
+**Before each task:** use `/clear` to reset your conversation. Notice how each task gets a clean start instead of carrying over context from the previous one.
 
 **What to notice:** Claude Code can:
 - Save files to your computer

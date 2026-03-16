@@ -52,3 +52,20 @@ You're now in a conversation with Claude — inside your project folder.
 - Claude Code **can write files** — it saves directly to your project
 - Claude Code **runs commands** — git, scripts, file operations
 - You talk to it in **plain English**, same as the console
+
+## Plan Mode (Principle 7)
+
+Before complex tasks, press **Shift+Tab** or type `/plan`:
+- Claude shows its plan before executing
+- You approve, adjust, or reject
+- Cheaper than letting Claude build the wrong thing
+
+## Session Management
+
+| Command | When | What it does |
+|---------|------|-------------|
+| `/clear` | Switching tasks | Fresh start, wipes conversation |
+| `/compact` | Same task, long conversation | Compresses context, keeps working |
+| `/plan` or `Shift+Tab` | Before complex tasks | Shows plan before executing |
+
+**Token tip:** Plan before building. Clear between tasks. This keeps costs down and output quality up.

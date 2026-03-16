@@ -56,6 +56,17 @@ Then generate:
 Format: [how to format the output]
 ```
 
+## Instructions vs. Tools
+
+| | Instructions (SKILL.md) | Tool Scripts |
+|---|---|---|
+| **What** | Text telling Claude what to do | Small programs that run exactly |
+| **Good for** | Creative work — drafting, analysis, strategy | Exact tasks — formatting, counting, filtering |
+| **Reliability** | ~80% consistent | 100% consistent |
+| **This bootcamp** | Yes — this is what you'll build | Later — next-level skill |
+
+**Rule of thumb:** If the output is inconsistent, make your instructions more specific first.
+
 ## Skill Ideas
 
 **For growth strategists:**

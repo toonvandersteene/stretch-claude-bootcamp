@@ -1,6 +1,6 @@
 # Session 1 — What is Claude + Why It Matters for Growth
 
-**Duration:** 45 minutes
+**Duration:** 49 minutes
 **Format:** Demo + hands-on + group challenge
 **What you need:** Laptop with access to [claude.ai](https://claude.ai)
 
@@ -16,7 +16,7 @@ No prior AI experience needed. We start from zero.
 
 ---
 
-## Concept + Demo (8 min)
+## Concept + Demo (12 min)
 
 ### AI in 2 minutes
 
@@ -43,6 +43,38 @@ Open [claude.ai](https://claude.ai). Walk through:
 | Analysis (data, campaigns, funnels) | Accessing your internal tools (yet) |
 | Structuring messy information | Remembering past conversations |
 | Brainstorming and ideation | Making decisions for you |
+
+### The 9 AI-First Principles
+
+These nine principles will guide everything we do in this bootcamp. Think of them as your operating system for working with AI.
+
+**Mindset**
+
+| # | Principle | In plain language |
+|---|-----------|------------------|
+| 1 | You Are Responsible | AI output with your name on it is your responsibility. Claude drafts, you decide. |
+| 2 | Build for Yourself First | Test on your own work before sharing with clients or the team. |
+| 3 | Narrow Scope | Solve one specific problem. Don't add features until the first thing works. |
+
+**Input quality**
+
+| # | Principle | In plain language |
+|---|-----------|------------------|
+| 4 | Speak the Right Language | Give Claude the right context: paste the brief, describe the ICP, include examples. |
+| 5 | Don't Be Stingy on Input | More detail in = more useful output. The effort is in the prompt, not the generation. |
+| 6 | Stick to the Point | Keep your instructions focused. Don't overload Claude with unrelated context. |
+
+**Workflow**
+
+| # | Principle | In plain language |
+|---|-----------|------------------|
+| 7 | Start with a Plan | Before building anything complex, review the plan first. Prevents rework. |
+| 8 | Start with a Clean Slate | Long conversations get noisy. Reset when switching tasks. |
+| 9 | Don't Build Your Own Agent | If Claude already solves the problem, use it directly. Don't add unnecessary layers. |
+
+> "We'll practice each of these across the bootcamp. By Session 8, you'll have used all nine."
+
+**Facilitator note:** Print the principles as a one-page reference card. Participants keep this for every session.
 
 ### Live demo
 
@@ -91,6 +123,7 @@ Everyone gets the same scenario:
 **Discussion after voting:**
 - What made the winning prompt better?
 - What context did they include that others didn't?
+- Which of the 9 principles did the winning prompt follow best? (Hint: look at Principles 4 and 5)
 
 ---
 

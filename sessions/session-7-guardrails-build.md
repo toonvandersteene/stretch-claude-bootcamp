@@ -1,14 +1,34 @@
 # Session 7 — Guardrails + Build Session
 
-**Duration:** 42 minutes
+**Duration:** 50 minutes
 **Goal:** Cover practical AI safety guidelines for client work, then use the remaining time to build and polish your Demo Day deliverable.
 **What participants need:** Claude Code open, repo pulled to latest, a task in mind for their capstone skill/workflow.
 
 ---
 
-## Guardrails Theory (5 min)
+## AI Safety + Guardrails (10 min)
 
-Quick and direct. Not a compliance lecture — practical rules for growth consultants using AI.
+Not a compliance lecture — practical safety rules for growth consultants using AI agents.
+
+### The three things that go wrong with AI
+
+| Risk | What happens | Real example |
+|------|-------------|--------------|
+| **Hallucination** | Claude invents facts, data, or sources that don't exist | "Your client's market grew 34% last year" — except it didn't. Claude made up the number. |
+| **Infinite loops** | Claude keeps trying the same failing approach over and over | Claude attempts to fix a broken file 15 times, burning tokens and producing nothing useful. |
+| **Unintended actions** | Claude does something you didn't mean it to | Claude sends a draft email instead of saving it, or deletes a file while "cleaning up." |
+
+### The Sorcerer's Apprentice Problem
+
+When you tell Claude to "automate X," it optimizes for the goal — not for your boundaries. It doesn't know what it SHOULDN'T do unless you tell it.
+
+**Rule:** Define what Claude should NOT do, not just what it should do. "Generate a client update but do NOT send it" is safer than "handle the client update."
+
+### Your safety net
+
+1. **Plan mode before risky actions** — review what Claude will do before it does it (Principle 7)
+2. **Review before sending** — Claude drafts, you decide. Nothing goes to a client without your eyes on it.
+3. **Least privilege** — only approve the permissions Claude needs. If it asks to do something unexpected, say no and ask why.
 
 ### What's OK to share with Claude
 
@@ -25,16 +45,13 @@ Quick and direct. Not a compliance lecture — practical rules for growth consul
 - Competitive intel under agreement
 - Unpublished client pricing or deal terms
 - Anything marked confidential
+- **Never paste API keys, passwords, or tokens into any AI tool**
 
 ### The golden rule
 
-> **Claude drafts, you decide.** Always review before sending to clients.
+> **Claude drafts, you decide.** Always review before sending to clients. You are responsible for everything with your name on it — that's Principle 1.
 
-Claude is fast and consistent, but it doesn't know your client relationship, political dynamics, or what was said off the record. You are the quality gate.
-
-### Full guidelines
-
-See `GUIDELINES.md` in the repo for the complete reference. Keep it bookmarked.
+Full guidelines: see `GUIDELINES.md` in the repo.
 
 ---
 
@@ -65,9 +82,9 @@ Pick something you actually do every week. If the skill saves you 30 minutes per
 
 ---
 
-## Build Time (32 min)
+## Build Time (27 min)
 
-This is the longest unstructured block in the bootcamp. The goal: have something demo-ready by the end.
+Focused build time for your Demo Day deliverable. The goal: have something demo-ready by the end.
 
 ### Steps
 

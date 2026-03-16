@@ -29,6 +29,22 @@
 | Competitive landscape | "Map the competitive landscape for [industry/product]. Include positioning, pricing tiers, and gaps." |
 | Value proposition | "Write a value proposition for [product] targeting [ICP]. Be specific about the outcome, not features." |
 
+## The 9 AI-First Principles
+
+| # | Principle | One-liner |
+|---|-----------|-----------|
+| 1 | You Are Responsible | Your name on it = your responsibility |
+| 2 | Build for Yourself First | Test on your own work before sharing |
+| 3 | Narrow Scope | One problem at a time |
+| 4 | Speak the Right Language | Match your input to the task (paste briefs, show examples) |
+| 5 | Don't Be Stingy on Input | More detail in = better output |
+| 6 | Stick to the Point | Focused instructions, not everything at once |
+| 7 | Start with a Plan | Plan before building |
+| 8 | Start with a Clean Slate | Reset conversations when switching tasks |
+| 9 | Don't Build Your Own Agent | Use Claude directly when it solves the problem |
+
+These principles guide the entire bootcamp. Keep this card handy.
+
 ## Tips for Better Results
 
 - **Be specific** — "mid-market CFOs in SaaS" beats "business leaders"

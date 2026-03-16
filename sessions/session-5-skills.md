@@ -1,6 +1,6 @@
 # Session 5 — Skills: Using + Building
 
-**Duration:** 45 minutes
+**Duration:** 48 minutes
 **Goal:** Learn to use and build Claude Code Skills — reusable commands that turn your best prompts into one-click workflows.
 **What participants need:** Claude Code open, access to the shared repo (pulled to latest).
 
@@ -34,6 +34,21 @@ That's it. No code. No config. Just a markdown file with clear instructions.
 - You already know how to write good prompts. Skills let you **save and reuse** them.
 - Everyone on the team can run the same skill and get consistent output.
 - The more skills in the repo, the more powerful the whole team gets.
+
+### Instructions vs. Tools — two types of skill building blocks
+
+When you build a skill, you're writing **instructions** — text that tells Claude what to do. Instructions are great for creative work (drafting, analyzing, brainstorming) because Claude uses judgment.
+
+But instructions are probabilistic. They work ~80% of the time. For tasks that need to be exact every time (formatting a CSV, counting words, filtering files), you'd use a **tool script** — a small program that runs deterministically.
+
+| Type | Good for | Reliability | Example |
+|------|----------|-------------|---------|
+| **Instructions** (SKILL.md) | Creative tasks — drafting, analysis, strategy | ~80% consistent | "Generate an ICP with 6 pain points" |
+| **Tool scripts** | Exact tasks — formatting, counting, filtering | 100% consistent | "Count words in all articles" |
+
+**For this bootcamp:** you'll write instructions. That's where 90% of the value is for growth work. Tool scripts are a next-level skill for later.
+
+**Key insight:** When a skill gives inconsistent output, make the instructions more specific before reaching for a script. Most inconsistency comes from vague instructions, not a limitation of Claude.
 
 ### Live demo
 
@@ -90,6 +105,7 @@ Again: look at the output, then open the SKILL.md to see how instructions became
 
 - What did you notice about the SKILL.md structure?
 - How specific were the instructions vs. how specific was the output?
+- Looking at the SKILL.md: is it instructions (creative judgment) or could parts of it be tool scripts (exact/deterministic)?
 
 ---
 
