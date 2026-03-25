@@ -51,11 +51,11 @@ stretch-claude-bootcamp/
 
 | Session | Title |
 |---------|-------|
-| 1 | What is Claude Code? Setup and first commands |
-| 2 | Prompt engineering for growth work |
-| 3 | Skills and slash commands |
-| 4 | Building your first skill |
-| 5 | Workflows and multi-step automation |
-| 6 | Working with data and analysis |
-| 7 | Team collaboration and shared libraries |
-| 8 | Demo day — share what you built |
+| 1 | How Claude Thinks + Why It Matters |
+| 2 | Prompt Engineering + Repeatable Prompts |
+| 3 | Claude Code: Setup + CLAUDE.md |
+| 4 | GitHub + The Shared Repo |
+| 5 | Skills: Using + Building |
+| 6 | MCPs + Guardrails |
+| 7 | Capstone Build Session |
+| 8 | Demo Day |

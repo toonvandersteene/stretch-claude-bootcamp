@@ -1,22 +1,20 @@
-# Session 3 — Claude Code + Terminal
+# Session 3 — Claude Code + CLAUDE.md
 
 **Duration:** 50 minutes
-**Format:** Install walkthrough + hands-on growth tasks
+**Format:** Install walkthrough + CLAUDE.md creation
 **What you need:** Laptop with Terminal access, internet connection
 
 ---
 
 ## Recap + Goal (2 min)
 
-Last week: everyone can write good prompts with RTCF.
+You can write good prompts and you've set up custom instructions. Today we move from Claude Chat to Claude Code.
 
-**Goal for today:** install Claude Code and use it for growth tasks. Claude Code = Claude in your terminal, working with your files.
+**Goal for today:** install Claude Code, understand token management, and create your own CLAUDE.md file.
 
 ---
 
-## Concept + Demo (13 min)
-
-### What is Claude Code
+## Why Claude Code (5 min)
 
 Same Claude, but running in your terminal. It can:
 - Read files on your computer
@@ -35,7 +33,9 @@ Same Claude, but running in your terminal. It can:
 
 **Rule of thumb:** if you need Claude to work with YOUR stuff (files, folders, tools), use Claude Code. If you just need a quick answer or draft, use Console.
 
-### Terminal 101
+---
+
+## Terminal 101 (3 min)
 
 A terminal is a text-based way to talk to your computer. That is all.
 
@@ -51,54 +51,9 @@ A terminal is a text-based way to talk to your computer. That is all.
 
 That is enough. Claude Code handles the rest.
 
-### Live demo
-
-1. Open Terminal
-2. `cd` to a project folder
-3. Start Claude Code
-4. Ask it to analyze a CSV file
-5. Show it generating a performance report and saving it to a file
-
-**Facilitator note:** use a real (anonymized) dataset. Show that Claude Code reads the file, processes it, and writes output — all from one conversation.
-
-### Plan mode — think before you build
-
-Before asking Claude Code to build something complex, press **Shift+Tab** (or type `/plan`). This enters Plan mode:
-- Claude outlines what it will do before doing it
-- You review the plan, adjust if needed, then approve
-- Saves time, tokens, and prevents rework
-
-**This is Principle 7: Start with a Plan.**
-
-Demo: type a complex request, press Shift+Tab, show the plan Claude proposes. Then approve it and let it execute.
-
-### Context management — keep your sessions clean
-
-Two commands you'll use regularly:
-
-| Command | When to use | What it does |
-|---------|-------------|-------------|
-| `/clear` | Switching to a different task | Wipes the conversation, fresh start |
-| `/compact` | Conversation is getting long but you're still on the same task | Compresses context, keeps working |
-
-**This is Principle 8: Start with a Clean Slate.** Long conversations accumulate noise. Reset when you notice Claude forgetting things or giving weird outputs.
-
-### Token cost awareness
-
-Claude Code uses tokens (think of them as units of processing). More complex tasks = more tokens = more cost.
-
-**Rules of thumb:**
-- Use `/plan` before big builds — planning is cheaper than rebuilding
-- Use `/clear` when you switch tasks — don't carry irrelevant context
-- Simple tasks (drafting a brief, analyzing a table) cost very little
-- Complex multi-step tasks (building skills, generating many files) cost more
-- Your team/company covers the cost, but be mindful — treat it like you would a shared budget
-
 ---
 
-## Guided Exercise (15 min) — Install + First Growth Task
-
-### Step-by-step install
+## Step-by-Step Install (15 min)
 
 Facilitator screen-shares. Everyone follows along.
 
@@ -131,20 +86,6 @@ claude
 
 Pair up. If your neighbor is stuck, help them. Installation issues are normal — do not let them derail you.
 
-### First task
-
-Once Claude Code is running, try ONE of these:
-
-1. **Orientation:** "Read the README.md and tell me what this repo is about"
-2. **Content generation:** "Draft a 5-email cold outreach sequence for [describe your ICP] and save it to a file called outreach-sequence.md"
-3. **Brief writing:** "I have this hypothesis: [describe it]. Generate an experiment brief and save it to a file"
-
-### Try Plan mode
-
-Pick one of the tasks above. Before asking Claude to do it, press **Shift+Tab** to enter Plan mode. Read the plan Claude proposes. Then approve it and let it run.
-
-Notice: the plan shows you what Claude will do before it does it. This is your safety net.
-
 ### If install fails
 
 Facilitator troubleshoots live. Common fixes:
@@ -156,47 +97,145 @@ Facilitator troubleshoots live. Common fixes:
 
 ---
 
-## Open Challenge (12 min) — Explore
+## Working Efficiently: Models, Plan Mode + Token Management (5 min)
 
-Try 3 different growth tasks in Claude Code:
+### Choosing your model
 
-1. **Landing page copy:** "Draft landing page copy for a client's lead magnet about [topic]. Save it to a file."
-2. **Funnel analysis:** "Here is a pirate funnel: [paste numbers]. Analyze it and identify the weakest conversion step."
-3. **Channel mix:** "Generate a channel mix recommendation for a [budget] budget targeting [ICP]."
+Claude comes in different models. Think of them as different levels of effort:
 
-**Before each task:** use `/clear` to reset your conversation. Notice how each task gets a clean start instead of carrying over context from the previous one.
+| Model | Best for | Speed | Cost |
+|-------|----------|-------|------|
+| **Haiku** | Quick tasks, simple questions, formatting | Fastest | Lowest |
+| **Sonnet** | Most daily work, drafting, analysis | Fast | Medium |
+| **Opus** | Complex reasoning, multi-step plans, deep analysis | Slower | Highest |
 
-**What to notice:** Claude Code can:
-- Save files to your computer
-- Work with multiple files in one conversation
-- Build on previous context (ask a follow-up and it remembers what you discussed)
+**In Claude Chat:** click the model name at the top of the conversation to switch.
 
-This is the difference from Console. Claude Code works WITH your files, not just in a chat window.
+**In Claude Code:** type `/model` to change, or press **Shift+Tab** to use plan mode which defaults to deeper thinking.
+
+**Rule of thumb:** start with Sonnet for most tasks. Switch to Opus when you need Claude to think harder (strategy, complex analysis). Use Haiku for quick formatting or simple lookups.
+
+### Plan mode — think before you build
+
+Before asking Claude Code to do something complex, press **Shift+Tab**. This enters Plan mode:
+- Claude outlines what it will do before doing it
+- You review the plan, adjust if needed, then approve
+- Saves time, tokens, and prevents rework
+
+**This is Principle 7: Start with a Plan.** Use it whenever you ask Claude to build, create, or restructure something.
+
+### Token management
+
+Tokens = units of processing. More complex tasks = more tokens = more cost. Three tools for efficiency:
+
+| Command | When to use | What it does |
+|---------|-------------|-------------|
+| `/clear` | Switching to a different task | Wipes the conversation, fresh start |
+| `/compact` | Conversation getting long, same task | Compresses context, keeps working |
+
+**Rules of thumb:**
+- Use plan mode before big builds — planning is cheaper than rebuilding
+- Use `/clear` when you switch tasks — don't carry irrelevant context
+- Simple tasks (drafting a brief, analyzing a table) cost very little
+- Complex multi-step tasks (building skills, generating many files) cost more
+
+Treat it like a shared budget — be mindful, not paranoid.
 
 ---
 
-## Show & Share (5 min)
+## CLAUDE.md + memory.md (8 min)
 
-1-2 people show what they generated in Claude Code.
+### CLAUDE.md — Your project instructions file
 
-**Questions to ask:**
-- What was different from using Console?
-- What felt easier? What felt harder?
+What it is: a markdown file in your project folder that Claude Code reads automatically at the start of every conversation. Think of it as custom instructions (from Session 2), but for Claude Code.
+
+How it works: when you start Claude Code in a folder that has a CLAUDE.md file, Claude reads it before you say anything. Every conversation starts with these instructions already loaded.
+
+**What to put in it:**
+- Your role and context: "I am a growth strategist at Stretch Innovation"
+- Output preferences: "Use tables over prose. Be direct."
+- Project-specific rules: "All client names must be anonymized" or "Output in Dutch when generating client-facing content"
+- Tools and systems you use: "We use Notion for project management, Gmail for client communication"
+- What NOT to do: "Never send emails without my explicit approval"
+
+**Where it lives:** in the root of your project folder. One CLAUDE.md per project.
+
+**Example:**
+
+```markdown
+# Growth Team — Stretch Innovation
+
+## Who I Am
+Growth strategist at a B2B consultancy. Non-technical.
+
+## Output Rules
+- Tables over prose
+- Be direct, no filler
+- Always include next steps
+
+## Project Context
+- Clients are typically scale-ups, 50-200 employees
+- We use RTCF for prompt structure
+
+## Safety
+- Never send emails without explicit approval
+- Anonymize all client names in examples
+```
+
+### memory.md — Persistent memory across conversations
+
+What it is: a file where Claude stores things it learns about you across conversations. Unlike CLAUDE.md (which you write), memory builds up over time as you work with Claude.
+
+How it works: Claude can save notes to memory (preferences, decisions, context). Next conversation, it reads the memory and picks up where it left off.
+
+**What gets stored:** your preferences, recurring patterns, things you've told Claude to remember.
+
+**You can read and edit it.** It is just a file. You can open it, change it, delete things.
+
+**Key difference:** CLAUDE.md = instructions you write. memory.md = notes Claude accumulates. Both make Claude smarter about your work over time.
 
 ---
 
-## Close (3 min)
+## Guided Exercise (10 min)
 
-### Takeaway
+### 1. Install Claude Code (if not done yet)
 
-Claude Code = Claude that works with your files and tools. Everything from here builds on this. We will use Claude Code in every remaining session.
+If you did not finish installation during the install block, do it now. Use the buddy system.
 
-### Homework
+### 2. First command
 
-Open Claude Code once this week. Do one growth task. Screenshot the result.
+Once Claude Code is running, type:
+
+> "Read the README.md and tell me what this repo is about"
+
+### 3. Create your CLAUDE.md
+
+In Claude Code, type:
+
+> "Create a CLAUDE.md file in this folder. Include: my role (growth [strategist/engineer] at Stretch Innovation), my output preferences (tables over prose, direct, no filler), and one project-specific rule."
+
+Claude will create the file for you. Read what it wrote. Edit if needed.
+
+### 4. Test it
+
+Type `/clear` to reset the conversation. Then ask Claude a question — anything related to your work.
+
+Notice how it already knows your role and preferences without you repeating them. That is CLAUDE.md working.
+
+---
+
+## Close (2 min)
 
 ### Verification
 
 Quick hands up: does everyone have Claude Code working?
 
 Anyone stuck → we will do a 15-minute troubleshooting slot before Session 4 starts. Let the facilitator know now so we can prepare.
+
+### Homework
+
+Open Claude Code once this week. Do one growth task. Notice how CLAUDE.md shapes the output.
+
+### Next session
+
+Next week: we connect to each other with GitHub.

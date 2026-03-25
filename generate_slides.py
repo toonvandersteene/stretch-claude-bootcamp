@@ -347,59 +347,58 @@ def close_slide(prs, takeaway, homework="", notes=""):
 
 
 # ============================================================
-# SESSION 1 — What is Claude + Why It Matters for Growth
+# SESSION 1 — How Claude Thinks + Why It Matters
 # ============================================================
 def build_session_1():
     prs = new_prs()
 
     title_slide(prs, 1,
-        "What is Claude + Why It Matters for Growth",
-        "By the end of today, everyone has used Claude for a real growth task\nand sees where it fits in their work.",
+        "How Claude Thinks + Why It Matters",
+        "By the end of today, everyone has used Claude for a real growth task\nand understands why it works the way it does.",
         notes="TRAINER'S NOTES: Welcome everyone warmly. Set the tone: this is hands-on, not a lecture. "
-              "Acknowledge range of experience levels. Key message: AI is a tool, not magic. "
-              "We're here to learn how to use it specifically for growth work. "
-              "Ask: 'Who has used ChatGPT or Claude before?' — calibrate to the room."
+              "Acknowledge range of experience levels. Key message: understanding how Claude thinks "
+              "changes how you use it. Ask: 'Who has used ChatGPT or Claude before?' — calibrate to the room."
     )
 
     scr_slide(prs,
-        "AI tools are available to everyone, but most growth teams use them for basic tasks — or not at all.",
-        "The teams that figure out how to use AI for growth-specific work (ICP building, funnel analysis, campaign optimization) will move faster than those that don't.",
-        "Today: we get hands-on with Claude for growth tasks and establish 9 principles that will guide everything we build.",
+        "AI tools are available to everyone on the team — Claude, ChatGPT, Copilot, and more.",
+        "Most teams use AI generically: 'write me an email,' 'summarize this.' They get generic output and conclude AI isn't that useful.",
+        "Understand how Claude actually works — token prediction, context, no memory — and you can use it specifically for growth work.",
         notes="TRAINER'S NOTES: Don't dwell on this slide. It sets context in 30 seconds. "
-              "The complication should feel real — most people use AI for generic tasks. "
-              "Transition: 'Let me show you what Claude can actually do for growth work.'"
+              "The complication should feel real — most people have tried AI and been underwhelmed. "
+              "Transition: 'Let me show you WHY that happens and how to fix it.'"
     )
 
     content_slide(prs,
-        "Claude excels at the work you already do — just faster",
+        "How Claude reasons — token prediction, not thinking",
         [
-            "Research synthesis and competitive analysis",
-            "Drafting copy, proposals, briefs, and frameworks",
-            "Structuring messy information into tables and deliverables",
-            "Analyzing data you paste in (CSV, campaign results, funnel numbers)",
-            "Brainstorming variants and alternatives",
+            "Claude predicts the next word based on everything before it. That's it.",
+            "Context window: Claude can only see what's in the current conversation.",
+            "No memory: when you start a new chat, Claude knows nothing about you.",
+            "Hallucination: Claude will confidently generate plausible but wrong information.",
+            "",
+            "Mental model: Claude is a CPU. Your input is RAM. You are the operating system.",
+            "The OS decides what to load, what to run, and what to trust.",
         ],
-        notes="TRAINER'S NOTES: Go through quickly. For each bullet, give a one-line example: "
-              "'Research synthesis — paste 5 articles, get a summary in 30 seconds.' "
-              "Don't oversell. Be matter-of-fact. Then show the limits slide."
+        notes="TRAINER'S NOTES: The CPU/RAM/OS metaphor is the anchor for the whole bootcamp. "
+              "Say it once, write it on the whiteboard, and reference it all session. "
+              "Hallucination example: 'Claude will say a market grew 34% — and make that number up.' "
+              "Let that land. Then: 'That's why Principle 1 is You Are Responsible.'"
     )
 
     table_slide(prs,
-        "Know the boundaries — Claude is powerful but not omniscient",
-        ["What Claude does well", "What Claude does NOT do"],
+        "Claude Chat vs. Cowork vs. Code — three tools, different jobs",
+        ["Tool", "What it is", "Use when"],
         [
-            ["Research synthesis", "Real-time / live data"],
-            ["Drafting (copy, briefs, emails)", "Guaranteed accuracy"],
-            ["Analysis (campaigns, funnels)", "Access your internal tools (yet)"],
-            ["Structuring messy information", "Remember past conversations"],
-            ["Brainstorming and ideation", "Make decisions for you"],
+            ["Claude Chat", "Browser-based conversation (claude.ai)", "Quick questions, brainstorming, one-off drafts"],
+            ["Claude Cowork", "Claude working alongside you in a project", "Longer tasks with documents and iteration"],
+            ["Claude Code", "Claude in your terminal, working with your files", "Multi-step workflows, file operations, tool connections"],
         ],
-        notes="TRAINER'S NOTES: Emphasize 'not guaranteed accuracy' — this is Principle 1 (You Are Responsible). "
-              "If Claude says a market grew 34%, verify it. Claude is a drafter, not a source of truth. "
-              "The 'yet' on internal tools is a teaser for Sessions 5-6 (Skills + MCPs)."
+        notes="TRAINER'S NOTES: Simple framing: 'Chat is for quick stuff. Cowork is for project work. "
+              "Code is for power users — that's where we're headed by Session 3.' "
+              "Today everyone uses Chat. Don't overwhelm with Code yet — just plant the seed."
     )
 
-    # 9 AI-First Principles
     content_slide(prs,
         "9 principles will guide everything we build in this bootcamp",
         [
@@ -434,65 +433,66 @@ def build_session_1():
               "Highlight Principle 1 as the most important: 'Everything else follows from this.'"
     )
 
-    # Live demo
     content_slide(prs,
-        "Live demo: from messy brief to structured ICP in 30 seconds",
+        "Live demo: watch how input quality changes output quality",
         [
-            "Watch: I paste a real client brief into Claude",
-            "Ask: 'Generate a structured ICP with demographics, pain points, and buying triggers'",
-            "Result: specific, structured, usable output — in seconds",
+            "Watch: I'll run the same task twice in Claude Chat.",
             "",
-            "Notice: the quality depends on what I put in (Principle 5: Don't Be Stingy on Input)",
+            "Round 1: vague prompt, no context — see what comes back.",
+            "Round 2: specific role, real context, clear format — see the difference.",
+            "",
+            "The model didn't change. The input did.",
+            "This is Principle 5 in action: Don't Be Stingy on Input.",
         ],
-        notes="TRAINER'S NOTES: This is the 'wow' moment. Use a real (anonymized) brief. "
-              "Paste it, ask for the ICP, let the room see the output appear. "
-              "Don't rush — let people read the output. Then say: 'Your turn.'"
+        notes="TRAINER'S NOTES: This is the 'aha' moment. Use a real (anonymized) growth task. "
+              "Run the vague prompt first — let the room see the generic output. "
+              "Then run the detailed version. The contrast should be dramatic. "
+              "Say: 'Same Claude. Different input. That's the entire skill.'"
     )
 
     exercise_slide(prs,
-        "Guided exercise: use Claude for a real growth task (15 min)",
+        "Guided exercise: pick one growth task and run it (10 min)",
         [
-            "Open claude.ai. Pick ONE task — use a real client or project if possible:",
+            "Open claude.ai. Pick ONE real task from your current work:",
             "",
-            "1. ICP generator — paste a client brief, ask for demographics + pain points + triggers",
-            "2. Competitive landscape — describe a market, ask for positioning and gaps",
-            "3. Campaign analysis — paste results, ask for what's working and recommendations",
+            "Examples: draft a client update, analyze campaign numbers,",
+            "build an ICP, write experiment hypotheses, structure a messy brief.",
             "",
-            "Then iterate once: 'Make the pain points more specific' or 'Add channel recommendations'",
+            "Run it. Then iterate once: ask Claude to improve one specific thing.",
             "",
-            "The second output will be better than the first. That's the core skill: iteration.",
+            "Notice: the second output is better. That's the core skill — iteration.",
         ],
-        notes="TRAINER'S NOTES: Walk around. Help people who are stuck with what to paste. "
-              "Common blocker: people don't have a brief handy. Have 2-3 anonymized briefs ready to share. "
-              "After 10 minutes, prompt: 'Now iterate — ask Claude to improve one thing.' "
-              "This is Principle 5 in action."
+        notes="TRAINER'S NOTES: Walk around. Help people who are stuck with what to try. "
+              "Common blocker: people don't have a task handy. Have 2-3 anonymized briefs ready to share. "
+              "After 7 minutes, prompt: 'Now iterate — ask Claude to improve one thing.' "
+              "This is Principle 5 in action. Debrief: 'What changed in the second output?'"
     )
 
     exercise_slide(prs,
-        "Prompt battle: who writes the best value proposition? (12 min)",
+        "Prompt Battle: same scenario, different prompts (8 min)",
         [
-            "Scenario: B2B SaaS company selling to mid-market CFOs.",
-            "Product: a new forecasting tool. You need a value proposition.",
+            "Everyone gets the same scenario:",
+            "  B2B SaaS company selling to mid-market CFOs.",
+            "  Product: forecasting tool. You need a value proposition.",
             "",
             "Rules:",
-            "  1. Write your own prompt (3 minutes)",
+            "  1. Write your own prompt (3 min)",
             "  2. Generate the value proposition with Claude",
             "  3. Share your best output",
             "  4. Group votes: whose value prop is most compelling?",
             "",
-            "After voting: which of the 9 principles did the winning prompt follow?",
-            "(Hint: look at Principles 4 and 5)",
+            "Debrief: what did the winning prompt do differently?",
         ],
         notes="TRAINER'S NOTES: This is competitive and fun — lean into it. "
               "Time the 3 minutes strictly. After outputs are shared, do a quick hand-raise vote. "
-              "In the debrief, connect to principles: the winner probably gave more context (P4) "
-              "and more detail (P5). This makes the principles concrete, not theoretical."
+              "In the debrief, connect to the mental model: the winner loaded better context into RAM. "
+              "The CPU (Claude) was the same for everyone. The OS (the person) made the difference."
     )
 
     close_slide(prs,
-        "Claude is useful for growth work right now.\nThe key is what you put in.",
-        "Use Claude once this week for a real growth task. Screenshot the result — we share next week.",
-        notes="TRAINER'S NOTES: Quick close. Remind them of the 9 principles card. "
+        "Better input = better output. Every time.\nYou are the operating system — Claude is the CPU.",
+        "Use Claude once this week for a real task. Screenshot the result — we share next week.",
+        notes="TRAINER'S NOTES: Quick close. Remind them of the 9 principles card and the CPU/RAM/OS model. "
               "Run the confidence pulse: 'Rate 1-5: how confident are you using AI for growth work?' "
               "Record responses — this is the baseline we compare against in Session 8. "
               "End on energy: 'Next week we learn to make every prompt consistently great.'"
@@ -503,40 +503,43 @@ def build_session_1():
 
 
 # ============================================================
-# SESSION 2 — Prompt + Context Engineering
+# SESSION 2 — Prompt Engineering + Repeatable Prompts
 # ============================================================
 def build_session_2():
     prs = new_prs()
 
     title_slide(prs, 2,
-        "Prompt + Context Engineering",
-        "Learn to write prompts that get consistently good output,\nand understand why context changes everything.",
+        "Prompt Engineering + Repeatable Prompts",
+        "Learn to write prompts that get consistently good output,\nthen save them so you never start from scratch again.",
         notes="TRAINER'S NOTES: Start with homework check: 'Who used Claude this week? What did you try?' "
-              "Get 2-3 quick shares. Then transition: 'Today we learn WHY some prompts work and others don't.'"
+              "Get 2-3 quick shares. Then transition: 'Today we learn WHY some prompts work and others don't — "
+              "and how to save the good ones so you never rewrite them.'"
     )
 
     scr_slide(prs,
-        "Last week everyone used Claude for a growth task and saw it can be useful.",
-        "But the output quality was inconsistent — some prompts got great results, others got generic fluff. The difference wasn't Claude. It was the prompt.",
-        "Today: the RTCF framework for writing prompts that consistently deliver, plus context engineering to make output specific.",
+        "Last week everyone used Claude and saw it can produce useful output when you give it good input.",
+        "But the output quality was inconsistent — some prompts got great results, others got generic fluff. And every time you start a new chat, you start from zero.",
+        "Today: the RTCF framework for consistent prompts, context engineering to make output specific, and custom instructions so Claude always knows who you are.",
         notes="TRAINER'S NOTES: The complication resonates because they experienced it last week. "
-              "Some people got great output, some got generic stuff. That's the hook."
+              "Some people got great output, some got generic stuff. The 'start from zero' point "
+              "sets up custom instructions later in the session."
     )
 
-    # Bad vs good prompt
     content_slide(prs,
-        "A bad prompt gets bad output — the problem is never Claude",
+        "A bad prompt gets bad output — let's see why",
         [
             'Bad prompt: "Write me some LinkedIn ad copy"',
-            "Result: generic, unusable, sounds like every other ad",
+            "Result: generic, unusable, sounds like every other ad.",
             "",
             "The prompt gave Claude nothing to work with.",
             "No audience. No value prop. No format. No tone.",
             "",
-            "Principle 5: Don't Be Stingy on Input.",
+            "Remember: Claude is a CPU. This prompt loaded empty RAM.",
+            "Garbage in, garbage out.",
         ],
         notes="TRAINER'S NOTES: Actually run this prompt live. Show the mediocre output. "
-              "Let the room see it. Then say: 'Now watch what happens when we give Claude what it needs.'"
+              "Let the room see it and react. Callback to Session 1: 'Remember the CPU/RAM/OS model? "
+              "This prompt loaded almost nothing into RAM.' Then: 'Now watch what happens with RTCF.'"
     )
 
     table_slide(prs,
@@ -557,28 +560,50 @@ def build_session_2():
     )
 
     content_slide(prs,
-        "Context engineering: the LLM is a CPU, context is RAM, you are the OS",
+        "Context engineering — callback to CPU/RAM/OS",
         [
-            "Claude doesn't know your client, your market, or your goals — unless you tell it.",
+            "Session 1: Claude is a CPU. Your input is RAM. You are the OS.",
+            "",
+            "Context engineering = deciding what to load into RAM.",
+            "Paste the brief. Describe the ICP. Include the data. Set constraints.",
             "",
             "The more relevant context you load, the more specific the output.",
-            "Paste the brief. Describe the ICP. Include the data.",
-            "",
-            "Demo: same prompt WITH a client brief vs. WITHOUT.",
-            "Watch the difference in specificity.",
+            "Same CPU, better RAM, dramatically different result.",
         ],
-        notes="TRAINER'S NOTES: The CPU/RAM/OS metaphor sticks with people. Say it once, don't belabor it. "
-              "The live demo is critical: run the exact same prompt twice — once with a pasted document, once without. "
-              "The with-context version will be dramatically more specific. Let the room react."
+        notes="TRAINER'S NOTES: This is a deliberate callback to Session 1. The metaphor should already be familiar. "
+              "Demo: run the exact same prompt twice — once with a pasted document, once without. "
+              "The with-context version will be dramatically more specific. Let the room react. "
+              "Say: 'You just upgraded the RAM. That's context engineering.'"
+    )
+
+    content_slide(prs,
+        "Custom Instructions — Claude remembers who you are",
+        [
+            "Problem: every new chat starts from zero. Claude doesn't know your role, your style, or your work.",
+            "",
+            "Custom Instructions fix this. They load automatically in every conversation.",
+            "Find them: claude.ai > Settings > Custom Instructions",
+            "",
+            "What to put in:",
+            "  Your role and domain (e.g., 'I'm a growth strategist at a B2B consultancy')",
+            "  Your preferences (e.g., 'tables over prose, direct language, no fluff')",
+            "  Your constraints (e.g., 'always use metric system, European market context')",
+            "",
+            "Preview: in Session 3, we'll create CLAUDE.md — the power-user version of this.",
+        ],
+        notes="TRAINER'S NOTES: Show the Custom Instructions screen in claude.ai. "
+              "Walk through where to find it. Show a real example — your own, if possible. "
+              "Key point: 'This is the simplest way to stop repeating yourself.' "
+              "The CLAUDE.md preview is a teaser — don't explain it yet, just plant the seed."
     )
 
     exercise_slide(prs,
-        "Before/after: rewrite a bad prompt with RTCF (15 min)",
+        "Before/After: rewrite a bad prompt with RTCF (12 min)",
         [
-            "Step 1: Write a deliberately bad prompt for a growth task you do weekly. Run it.",
+            "Step 1: Write a deliberately bad prompt for a task you do weekly. Run it.",
             "Step 2: See the generic output.",
-            "Step 3: Rewrite with RTCF. Run the improved version.",
-            "Step 4: Compare. How much better is the output?",
+            "Step 3: Rewrite with RTCF — add Role, sharpen Task, load Context, specify Format.",
+            "Step 4: Run the improved version. Compare side by side.",
             "",
             "Examples to try:",
             '  Bad: "Write an experiment brief"',
@@ -588,31 +613,54 @@ def build_session_2():
         ],
         notes="TRAINER'S NOTES: Walk around. Most people struggle with R (Role) — they forget to set it. "
               "Coach them: 'What role would you give to a freelancer doing this task? Say that.' "
-              "After 10 min: 'Now compare your two outputs side by side. What changed?'"
+              "After 8 min: 'Now compare your two outputs side by side. What changed?' "
+              "Debrief: the improved version loaded better context into RAM."
+    )
+
+    content_slide(prs,
+        "Save your best prompts — you'll reuse them every week",
+        [
+            "A good prompt is an asset. Don't retype it every time.",
+            "",
+            "Template format:",
+            "  # [Task Name]",
+            "  Role: [who Claude is]",
+            "  Task: [what to produce]",
+            "  Context: [paste your brief / data here]",
+            "  Format: [output structure]",
+            "",
+            "Save as a text file, a Notion page, or a note. Whatever you'll actually find again.",
+            "In Session 5, we turn these into one-command skills.",
+        ],
+        notes="TRAINER'S NOTES: Show a real saved prompt template on screen. "
+              "The format doesn't matter — what matters is they save it somewhere findable. "
+              "Say: 'The prompts you save this week become the raw material for skills in Session 5. "
+              "The better your prompts now, the better your skills later.'"
     )
 
     exercise_slide(prs,
-        "Context loading test: same prompt, with vs. without a document (12 min)",
+        "Context Loading Test: same prompt, with vs. without a document (5 min)",
         [
             "Upload a real client brief or project document to Claude.",
-            "Ask Claude to generate GTM recommendations WITH the document.",
+            "Run your RTCF prompt WITH the document attached.",
             "",
-            "Then try the SAME prompt WITHOUT the document.",
+            "Then run the SAME prompt WITHOUT the document.",
             "",
-            "Compare: how much more specific is the output with context?",
-            "This is Principle 4 (Speak the Right Language) and 5 (Don't Be Stingy) in action.",
+            "Compare: how much more specific is the output with context loaded?",
+            "This is context engineering in action — better RAM, better output.",
         ],
-        notes="TRAINER'S NOTES: If people don't have a document handy, provide 2-3 anonymized briefs. "
-              "The difference should be obvious. In the debrief, ask: 'Would you send the no-context version "
-              "to a client?' The answer is always no."
+        notes="TRAINER'S NOTES: Quick exercise to reinforce the concept. If people don't have a document handy, "
+              "provide 2-3 anonymized briefs. The difference should be obvious. "
+              "In the debrief, ask: 'Would you send the no-context version to a client?' The answer is always no."
     )
 
     close_slide(prs,
-        "RTCF + context = consistently better output.\nThe prompt IS the skill.",
-        "Write 3 RTCF prompts for tasks you do weekly. Save them — we'll use them later.",
-        notes="TRAINER'S NOTES: Emphasize: the prompts they save this week become the raw material for "
-              "skills in Session 5. 'The better your prompts now, the better your skills later.' "
-              "Quick show: 1-2 people share their before/after comparison."
+        "RTCF + context + custom instructions =\nconsistently better output without starting from scratch.",
+        "Save 3 RTCF prompts for tasks you do weekly. Set up Custom Instructions in claude.ai.",
+        notes="TRAINER'S NOTES: Two concrete homework items. Emphasize both. "
+              "Quick show: 1-2 people share their before/after comparison. "
+              "End with: 'Next week we install Claude Code and create CLAUDE.md — "
+              "the power-user version of Custom Instructions.'"
     )
 
     prs.save(os.path.join(OUTPUT_DIR, "session-2-prompt-engineering.pptx"))
@@ -620,24 +668,25 @@ def build_session_2():
 
 
 # ============================================================
-# SESSION 3 — Claude Code + Terminal
+# SESSION 3 — Claude Code: Setup + CLAUDE.md
 # ============================================================
 def build_session_3():
     prs = new_prs()
 
     title_slide(prs, 3,
-        "Claude Code + Terminal",
-        "Install Claude Code and use it for growth tasks.\nClaude Code = Claude in your terminal, working with your files.",
+        "Claude Code — Setup + CLAUDE.md",
+        "Install Claude Code, learn the terminal basics,\nand create the file that makes Claude work the way you want.",
         notes="TRAINER'S NOTES: This is the highest-risk session — installs can fail. "
               "Have a backup plan: VS Code with Claude extension. Buddy system starts now. "
               "Arrive 10 min early to test your own setup. Have the install commands ready on screen."
     )
 
     scr_slide(prs,
-        "Everyone can write good prompts with RTCF and understands context engineering.",
-        "But Claude Console is limited to chat — it can't read your files, save outputs, or connect to your tools. For real growth workflows, you need Claude working with your actual project files.",
-        "Today: install Claude Code, learn the essential terminal commands, and use Plan mode + context management from day one.",
+        "Everyone can write good prompts with RTCF and has Custom Instructions set up in Claude Chat.",
+        "But Chat is limited — it can't read your files, save outputs, or run multi-step workflows. And Custom Instructions only work in the browser. For real work, you need Claude in your terminal with persistent configuration.",
+        "Today: install Claude Code, learn 3 terminal commands, choose the right model, and create CLAUDE.md — the file that tells Claude exactly how to work with you.",
         notes="TRAINER'S NOTES: Keep this brief. The room wants to install, not listen. "
+              "Callback: 'Remember Custom Instructions from last week? CLAUDE.md is the power-user version.' "
               "Transition quickly: 'Let me show you what Claude Code can do, then we install.'"
     )
 
@@ -647,72 +696,31 @@ def build_session_3():
         [
             ["Quick one-off questions", "Working with local files and folders"],
             ["Simple drafts", "Multi-file / multi-step tasks"],
-            ["No setup needed", "Connecting to tools (Notion, Gmail)"],
-            ["Brainstorming", "Building reusable skills"],
+            ["Custom Instructions (browser only)", "CLAUDE.md + memory.md (persistent, portable)"],
+            ["No setup needed", "Connecting to tools (Notion, Gmail) via MCPs"],
         ],
         notes="TRAINER'S NOTES: Simple rule: 'If you need Claude to work with YOUR stuff — files, folders, tools — "
-              "use Claude Code. If you just need a quick answer, use Console.' Don't overthink this."
+              "use Claude Code. If you just need a quick answer, use Chat.' "
+              "Highlight the CLAUDE.md row: 'This is the upgrade path from Custom Instructions.'"
     )
 
-    table_slide(prs,
-        "You only need three terminal commands — Claude Code handles the rest",
-        ["Command", "What it does", "Example"],
+    content_slide(prs,
+        "Terminal 101 — you only need three commands",
         [
-            ["pwd", "Shows which folder you're in", "/Users/yourname/Projects"],
-            ["ls", "Lists files in the current folder", "README.md, skills/, prompts/"],
-            ["cd [path]", "Moves to a different folder", "cd ~/Projects/stretch-claude-bootcamp"],
+            "pwd — shows which folder you're in (Print Working Directory)",
+            "  Example: /Users/yourname/Projects",
+            "",
+            "ls — lists files in the current folder",
+            "  Example: README.md, skills/, prompts/",
+            "",
+            "cd [path] — moves to a different folder (Change Directory)",
+            "  Example: cd ~/Projects/stretch-claude-bootcamp",
+            "",
+            "That's it. Claude Code handles everything else.",
         ],
         notes="TRAINER'S NOTES: Don't teach more terminal than this. People will feel overwhelmed. "
-              "Say: 'These three commands are all you need. Claude Code does everything else.' "
-              "Demo each one live before the install."
-    )
-
-    content_slide(prs,
-        "Plan mode prevents wasted time and tokens (Principle 7)",
-        [
-            "Before complex tasks, press Shift+Tab (or type /plan).",
-            "Claude shows you what it will do BEFORE doing it.",
-            "You review, adjust, then approve.",
-            "",
-            "Why this matters:",
-            "  Planning is cheaper than rebuilding.",
-            "  You catch mistakes before they happen.",
-            "  Principle 7: Start with a Plan.",
-        ],
-        notes="TRAINER'S NOTES: Demo this live after install. Type a complex request, press Shift+Tab, "
-              "show the plan Claude proposes. Then approve and let it run. "
-              "Say: 'Every time you ask Claude to build something with more than 2 steps, plan first.'"
-    )
-
-    table_slide(prs,
-        "Keep your sessions clean with two commands (Principle 8)",
-        ["Command", "When to use", "What it does"],
-        [
-            ["/clear", "Switching to a different task", "Wipes the conversation — fresh start"],
-            ["/compact", "Long conversation, same task", "Compresses context, keeps working"],
-            ["/plan or Shift+Tab", "Before complex tasks", "Shows plan before executing"],
-        ],
-        notes="TRAINER'S NOTES: The /clear and /compact commands prevent the most common frustration: "
-              "'Claude is forgetting what I said' or giving weird outputs. "
-              "Long conversations get noisy. Say: 'When in doubt, /clear and start fresh.' "
-              "Also mention token cost: clearing between tasks saves money."
-    )
-
-    content_slide(prs,
-        "Tokens cost money — be mindful like a shared budget",
-        [
-            "Claude Code uses tokens (units of processing). More complex = more tokens = more cost.",
-            "",
-            "Rules of thumb:",
-            "  Use /plan before big builds — planning is cheaper than rebuilding",
-            "  Use /clear when switching tasks — don't carry irrelevant context",
-            "  Simple tasks (draft a brief, analyze a table) cost very little",
-            "  Complex multi-step tasks cost more",
-            "  Your company covers the cost, but treat it like a shared resource",
-        ],
-        notes="TRAINER'S NOTES: Don't scare people about costs — just set the expectation. "
-              "Say: 'Think of it like electricity. You don't panic about the bill, but you turn off the lights.' "
-              "/plan and /clear are the two biggest cost-savers."
+              "Demo each one live. Say: 'Three commands. That's your entire terminal education for today.' "
+              "Write them on the whiteboard so people can reference during the install."
     )
 
     exercise_slide(prs,
@@ -727,7 +735,8 @@ def build_session_3():
             "Step 5:  Authenticate when prompted",
             "",
             "First task: 'Read the README.md and tell me what this repo is about'",
-            "Then try Plan mode: press Shift+Tab before your next request.",
+            "",
+            "Stuck? Ask your buddy first, then the facilitator.",
         ],
         notes="TRAINER'S NOTES: Screen-share every step. Wait for the room. "
               "Common issues: Node.js not installed (download from nodejs.org), "
@@ -737,30 +746,109 @@ def build_session_3():
               "VS Code with Claude extension is the fallback."
     )
 
-    exercise_slide(prs,
-        "Explore: try 3 growth tasks in Claude Code (12 min)",
+    table_slide(prs,
+        "Choose the right model for the job",
+        ["Model", "Best for", "Speed", "Cost"],
         [
-            "Before each task, type /clear to reset. Notice the clean start.",
-            "",
-            "1. 'Draft landing page copy for a lead magnet about [topic]. Save it to a file.'",
-            "2. 'Here's a pirate funnel: [paste numbers]. Identify the weakest stage.'",
-            "3. 'Generate a channel mix for a [budget] budget targeting [ICP].'",
-            "",
-            "What to notice: Claude Code saves files, works with multiple files,",
-            "and builds on context — all things Console can't do.",
+            ["Haiku", "Quick edits, formatting, simple lookups", "Fastest", "Cheapest"],
+            ["Sonnet", "Most tasks: drafting, analysis, building skills", "Fast", "Medium"],
+            ["Opus", "Complex reasoning, multi-step strategy, nuanced writing", "Slower", "Highest"],
         ],
-        notes="TRAINER'S NOTES: Walk around. Help people who are typing commands wrong. "
-              "Key coaching moment: if someone's output is vague, remind them of RTCF from last week. "
-              "After 10 min: 'Use /clear between tasks. Did it feel different?'"
+        notes="TRAINER'S NOTES: Simple rule: 'Start with Sonnet. Switch to Haiku for quick stuff, "
+              "Opus when you need deep thinking.' Show how to switch models in Claude Code. "
+              "Don't overthink this — Sonnet is the default and covers 80% of work."
+    )
+
+    content_slide(prs,
+        "Plan mode + token management — work smart from day one",
+        [
+            "/clear — wipes the conversation. Use when switching tasks.",
+            "/compact — compresses context but keeps working. Use in long sessions.",
+            "Shift+Tab — activates Plan mode. Claude shows what it will do BEFORE doing it.",
+            "",
+            "Why this matters:",
+            "  Planning is cheaper than rebuilding (Principle 7: Start with a Plan)",
+            "  Clean slates prevent confused output (Principle 8: Start with a Clean Slate)",
+            "  Tokens cost money — treat them like a shared resource",
+        ],
+        notes="TRAINER'S NOTES: Demo each command live after install. "
+              "Type a complex request, press Shift+Tab, show the plan Claude proposes. "
+              "Say: 'Think of tokens like electricity. You don't panic about the bill, but you turn off the lights. "
+              "/plan and /clear are your two biggest cost-savers.'"
+    )
+
+    content_slide(prs,
+        "CLAUDE.md — the file that tells Claude how to work with you",
+        [
+            "CLAUDE.md is a markdown file that loads automatically every time you start Claude Code.",
+            "",
+            "What to put in it:",
+            "  Who you are and what you do",
+            "  Your preferences (tables over prose, direct tone, specific formats)",
+            "  Rules and constraints (e.g., 'always use RTCF,' 'never assume I know git')",
+            "  Project context (what you're working on, key terminology)",
+            "",
+            "Where it lives: in the root of your project folder, or in ~/.claude/ for global settings.",
+            "Think of it as Custom Instructions — but persistent, portable, and version-controlled.",
+        ],
+        notes="TRAINER'S NOTES: Show a real CLAUDE.md on screen — your own, if possible. "
+              "Walk through section by section. Callback: 'Remember Custom Instructions from Session 2? "
+              "This is the same idea, but it lives in a file you control. It travels with your project. "
+              "And it works in Claude Code, not just the browser.'"
+    )
+
+    content_slide(prs,
+        "memory.md — what Claude learns about you over time",
+        [
+            "memory.md is auto-generated by Claude Code as it learns your preferences.",
+            "",
+            "Key difference from CLAUDE.md:",
+            "  CLAUDE.md = you write it. Your instructions to Claude.",
+            "  memory.md = Claude writes it. What Claude has learned about you.",
+            "",
+            "Examples of what ends up in memory.md:",
+            "  'Toon prefers tables over prose'",
+            "  'Always use Belgian market context for comp benchmarks'",
+            "  'Two GitHub accounts: personal vs. work'",
+            "",
+            "You can read and edit memory.md — it's just a file.",
+        ],
+        notes="TRAINER'S NOTES: Keep this brief. The distinction is simple: "
+              "'CLAUDE.md is your instructions. memory.md is Claude's notes about you.' "
+              "Show where memory.md lives (~/.claude/). Open one and scroll through. "
+              "Say: 'Over time, Claude gets better at working with you. This is how.'"
+    )
+
+    exercise_slide(prs,
+        "Create your CLAUDE.md (10 min)",
+        [
+            "In Claude Code, say:",
+            '  "Create a CLAUDE.md file for me. I am a [role] at [company].',
+            "   My preferences: [list 3-5 things].",
+            '   Rules: [list 2-3 constraints]."',
+            "",
+            "Or write it yourself — it's just a markdown file.",
+            "",
+            "Minimum sections:",
+            "  Who I am + what I do",
+            "  Output preferences (format, tone, length)",
+            "  Rules (what Claude should always/never do)",
+            "",
+            "Test it: start a new Claude Code session and see if it follows your instructions.",
+        ],
+        notes="TRAINER'S NOTES: Walk around. Help people who are stuck on what to include. "
+              "Coach them: 'What do you always have to repeat to Claude? Put that in CLAUDE.md.' "
+              "After 7 min: 'Start a fresh session with /clear. Ask Claude something. "
+              "Does the output match your preferences now?' That's the verification."
     )
 
     close_slide(prs,
-        "Claude Code = Claude that works with your files and tools.\nEverything from here builds on this.",
-        "Open Claude Code once this week. Do one growth task. Screenshot.",
-        notes="TRAINER'S NOTES: Quick verification: 'Hands up if Claude Code is working.' "
-              "Anyone stuck → schedule a 15-min troubleshooting slot before Session 4. "
-              "Key message: 'From now on, we use Claude Code every session.' "
-              "Remind them: Plan mode + /clear are their two new best friends."
+        "Claude Code is installed. CLAUDE.md is set up.\nFrom here, everything builds on this foundation.",
+        "Refine your CLAUDE.md this week — add rules as you notice things you keep repeating. Use Claude Code for one real task.",
+        notes="TRAINER'S NOTES: Quick verification: 'Hands up if Claude Code is working. "
+              "Hands up if you have a CLAUDE.md.' Anyone stuck → schedule a 15-min troubleshooting slot "
+              "before Session 4. Key message: 'From now on, we use Claude Code every session.' "
+              "Next week: GitHub + the shared repo."
     )
 
     prs.save(os.path.join(OUTPUT_DIR, "session-3-claude-code.pptx"))
@@ -864,109 +952,112 @@ def build_session_5():
 
     title_slide(prs, 5,
         "Skills: Using + Building",
-        "Turn your best prompts into reusable one-click commands\nthat anyone on the team can run.",
-        notes="TRAINER'S NOTES: This session is a 'level up' moment. People go from writing prompts to packaging them. "
-              "Start with: 'Remember the templates you pushed last week? Today we turn them into commands.' "
-              "Have the two pre-loaded skills tested and ready to demo."
+        "Turn your best prompts into one-command workflows\nthat anyone on the team can run.",
+        notes="TRAINER'S NOTES: This is the 'level up' session. People go from writing prompts to packaging them. "
+              "Start with: 'Remember the templates you pushed to the repo last week? Today we turn them into commands.' "
+              "Have /icp-builder and /experiment-brief pre-loaded and tested before the session."
     )
 
     scr_slide(prs,
-        "The team has a shared repo with prompt templates — reusable but still require copy-pasting.",
-        "Copying a template, pasting it, filling in the blanks every time creates friction. People stop using templates when they're not effortless.",
-        "Today: package your best prompts as Skills — one command, consistent output, shareable with the whole team.",
-        notes="TRAINER'S NOTES: Quick transition. Say: 'Last week you wrote templates. "
-              "Today you make them into commands. Type /skill-name and it runs. That simple.'"
+        "You pushed prompt templates to the shared repo — reusable starting points for growth tasks.",
+        "Re-typing the same prompt every time is inefficient. You copy, paste, fill in blanks, adjust format. People stop using templates when they're not effortless.",
+        "Package your best prompts into skills — one command, consistent output, shareable with the whole team.",
+        notes="TRAINER'S NOTES: Quick transition — 30 seconds max. Say: 'Last week you saved templates. "
+              "This week you make them into commands. Type /skill-name and it runs. That's the whole idea.'"
     )
 
     content_slide(prs,
-        "A skill is just a markdown file that Claude follows when you type a command",
+        "A skill is a folder with a SKILL.md file — no code, just markdown instructions",
         [
             "skills/experiment-brief/SKILL.md = the /experiment-brief command",
             "",
-            "No code. No config. Just clear instructions in markdown.",
+            "No code. No config files. Just plain markdown instructions that Claude follows.",
             "",
-            "Why this matters:",
-            "  Consistent output every time you run it",
-            "  Anyone on the team can use your skill",
-            "  The more skills in the repo, the more powerful the team gets",
+            "How it works:",
+            "  You type /experiment-brief in Claude Code",
+            "  Claude reads the SKILL.md file",
+            "  Claude follows the instructions and generates the output",
+            "",
+            "The more specific the instructions, the more consistent the output.",
         ],
-        notes="TRAINER'S NOTES: Show the folder structure on screen. Open a SKILL.md file. "
-              "Say: 'This is literally a text file with instructions. Nothing technical.'"
+        notes="TRAINER'S NOTES: Show the folder structure on screen: skills/ > experiment-brief/ > SKILL.md. "
+              "Open the SKILL.md file so they see it's just text. Say: 'This is a text file with instructions. "
+              "That's it. No programming. No setup. You already know how to write instructions — that's the skill.'"
     )
 
     table_slide(prs,
         "Instructions handle creative work, tool scripts handle exact work",
-        ["Type", "Good for", "Reliability", "This bootcamp?"],
+        ["Type", "Good for", "Reliability"],
         [
-            ["Instructions (SKILL.md)", "Creative tasks: drafting, analysis, strategy", "~80% consistent", "Yes — this is what you build"],
-            ["Tool scripts", "Exact tasks: formatting, counting, filtering", "100% consistent", "Later — next-level skill"],
+            ["Instructions (SKILL.md)", "Creative tasks: drafting, analysis, strategy", "~80% consistent"],
+            ["Tool scripts", "Exact tasks: formatting, counting, filtering", "100% consistent"],
         ],
-        notes="TRAINER'S NOTES: Important distinction but keep it brief. "
-              "Key message: 'If your skill gives inconsistent output, make the instructions more specific FIRST. "
-              "Don't assume you need a script. 90% of the time, better instructions fix it.' "
-              "This is a Nice-to-Know, not a blocker."
-    )
-
-    content_slide(prs,
-        "Live demo: from one-line hypothesis to full experiment brief",
-        [
-            "Watch: I type /experiment-brief",
-            'Input: "Adding a pricing calculator to the landing page will increase demo requests by 15%"',
-            "",
-            "Claude generates: hypothesis, metrics, test design, success criteria, duration, risks",
-            "",
-            "Now: open the SKILL.md file — see how instructions map to output sections",
-            "Everything Claude just did came from that one file.",
-        ],
-        notes="TRAINER'S NOTES: Run the demo live. Let the output generate while people watch. "
-              "Then open the SKILL.md and point: 'See this instruction? That's why the output has that section.' "
-              "This is the bridge from 'magic' to 'I can build this.'"
+        notes="TRAINER'S NOTES: Important distinction but keep it brief. Say: 'Instructions are what you build today. "
+              "They handle creative work — drafting, analysis, strategy. About 80% consistent. "
+              "Tool scripts are code — 100% reliable but need a developer. If your skill gives inconsistent output, "
+              "make the instructions more specific FIRST. 90% of the time, better instructions fix it.'"
     )
 
     exercise_slide(prs,
-        "Run two pre-loaded skills — then look under the hood (15 min)",
+        "Use two pre-loaded skills — then look under the hood (10 min)",
         [
             "Skill 1: /icp-builder",
             '  Input: "B2B SaaS platform automating accounts payable for mid-market companies"',
-            "  Look at output. Then: 'Show me skills/icp-builder/SKILL.md'",
+            "  Look at the output. Then open skills/icp-builder/SKILL.md and read the instructions.",
             "",
             "Skill 2: /experiment-brief",
             '  Input: "Adding social proof to landing page will increase demo requests"',
-            "  Look at output. Then: 'Show me skills/experiment-brief/SKILL.md'",
+            "  Look at the output. Then open skills/experiment-brief/SKILL.md.",
             "",
-            "Debrief: How specific were the instructions vs. the output?",
-            "Is it instructions (creative judgment) or could parts be tool scripts?",
+            "Compare: how do the instructions map to the output sections?",
         ],
-        notes="TRAINER'S NOTES: Let people explore. After running each skill, make sure they "
-              "open the SKILL.md and connect instructions to output. "
-              "The debrief question about instructions vs. tools reinforces the distinction from earlier."
+        notes="TRAINER'S NOTES: Let people explore both skills. The key moment is when they open the SKILL.md "
+              "and see 'oh, THAT instruction created THAT section.' Walk around and point this out. "
+              "After 8 min, ask: 'Who can see how the instructions connect to the output?' Brief group share."
     )
 
     exercise_slide(prs,
-        "Build your first skill (12 min)",
+        "Use a teammate's skill (5 min)",
         [
-            "Pick a recurring growth deliverable from your role:",
-            "  Strategists: GTM planner, competitive analysis, funnel auditor, value prop generator",
-            "  Engineers: ad copy generator, cold outreach sequence, landing page scaffold, CRO checklist",
+            "Step 1: Pull the latest from the repo:  git pull",
+            "Step 2: Browse the skills/ folder — what did your teammates push?",
+            "Step 3: Pick one skill and run it with your own input",
+            "",
+            "After running it:",
+            "  Did it produce useful output?",
+            "  What would you change about the instructions?",
+            "  Tell the skill author one improvement suggestion.",
+        ],
+        notes="TRAINER'S NOTES: This exercise builds the team feedback loop. If nobody has pushed skills yet, "
+              "use the pre-loaded ones. The value is in the conversation: 'What would you change?' "
+              "This teaches people to iterate on SKILL.md files, not just write them once."
+    )
+
+    exercise_slide(prs,
+        "Build your first skill (15 min)",
+        [
+            "Pick a task you do at least once a week. Build a skill for it.",
             "",
             "Steps:",
-            '  1. Ask Claude Code: "Create a skill called [name] in skills/ folder. It should [describe it]"',
-            "  2. Review the SKILL.md Claude generates",
-            "  3. Test: type /your-skill-name",
-            "  4. Iterate if needed",
+            '  1. Tell Claude Code: "Create a skill called [name] in the skills/ folder.',
+            '     It should [describe what it produces, what sections, what format]"',
+            "  2. Review the SKILL.md Claude generates — is it specific enough?",
+            "  3. Test it: type /your-skill-name and give it real input",
+            "  4. Iterate: refine instructions based on the output",
             '  5. Push: git add . && git commit -m "Add [name] skill" && git push',
         ],
-        notes="TRAINER'S NOTES: Circulate. Most common issue: people write vague instructions. "
-              "Coach them: 'What output sections do you want? What format? How many items in each section?' "
-              "If someone finishes early, have them test someone else's skill and give feedback."
+        notes="TRAINER'S NOTES: Circulate actively. Most common issue: vague instructions that produce vague output. "
+              "Coach them: 'What sections do you want in the output? What format? How long?' "
+              "At 10 min: 'If you haven't tested yet, test now.' At 13 min: 'Push your skill.' "
+              "If someone finishes early, have them test a teammate's skill and suggest improvements."
     )
 
     close_slide(prs,
         "Skills turn your expertise into reusable commands.\nEvery skill you build makes the whole team faster.",
-        "Use your skill once for real client work this week. Refine based on whether the output was actually useful.",
-        notes="TRAINER'S NOTES: 1-2 people demo their skill live. Quick feedback from the group. "
-              "End with: 'Next week, we connect Claude to your other tools — Notion, Gmail, Calendar. "
-              "That's when it becomes a real workflow tool.'"
+        "Use your skill for real client work this week. If the output isn't useful enough, refine the SKILL.md.",
+        notes="TRAINER'S NOTES: 1-2 people demo their skill live. Quick group feedback. "
+              "End with: 'Next week we connect Claude to your tools — Notion, Gmail, Calendar — "
+              "and we cover the safety rules for working with AI agents. That's when skills become workflows.'"
     )
 
     prs.save(os.path.join(OUTPUT_DIR, "session-5-skills.pptx"))
@@ -974,45 +1065,93 @@ def build_session_5():
 
 
 # ============================================================
-# SESSION 6 — MCPs: Connecting Claude to Your Tools
+# SESSION 6 — MCPs + Guardrails
 # ============================================================
 def build_session_6():
     prs = new_prs()
 
     title_slide(prs, 6,
-        "MCPs: Connecting Claude to Your Tools",
-        "Connect Claude Code to Notion, Gmail, and Calendar.\nClaude goes from text tool to workflow tool.",
-        notes="TRAINER'S NOTES: MCP setup is pre-configured. This session should feel like magic: "
-              "'Claude can now read your Notion, draft your emails, check your calendar.' "
-              "Have the settings files ready. Test all three MCPs before the session."
+        "MCPs + Guardrails",
+        "Connect Claude to your tools and learn the safety rules\nfor working with AI agents.",
+        notes="TRAINER'S NOTES: This session has two halves: MCPs (connecting tools) and guardrails (staying safe). "
+              "MCP setup is pre-configured. Test all three MCPs before the session. "
+              "The guardrails section should feel practical, not scary — real examples, real defenses."
     )
 
     scr_slide(prs,
-        "Everyone can build skills — reusable commands that generate growth deliverables from Claude Code.",
-        "But the skills work in isolation. To do real work, you need Claude to pull from Notion, draft in Gmail, and check Calendar — not just generate text in a vacuum.",
-        "Today: connect Claude to your tools. Skills + MCPs = automated growth workflows.",
-        notes="TRAINER'S NOTES: The key insight: 'Skills tell Claude WHAT to do. MCPs give Claude access to WHERE your data lives.' "
-              "Demo the full chain: Notion → Claude generates → Gmail draft. Let them see the end-to-end."
+        "You can build and share skills — reusable commands that generate growth deliverables.",
+        "Skills only generate text. They can't read your Notion, draft your emails, or check your calendar. And as workflows get more powerful, they get riskier.",
+        "MCPs connect Claude to your tools. Guardrails keep you safe. Together, they turn Claude into a real workflow tool.",
+        notes="TRAINER'S NOTES: Two key ideas in 30 seconds. 'Skills tell Claude WHAT to do. "
+              "MCPs give Claude access to WHERE your data lives. Guardrails define what Claude should NOT do.' "
+              "Transition: 'Let me show you what MCPs can do, then we'll cover the safety rules.'"
     )
 
-    content_slide(prs,
-        "MCPs are plugins that let Claude talk to your external tools",
+    table_slide(prs,
+        "MCPs let Claude read, write, and act in your tools",
+        ["MCP", "What Claude can do"],
         [
-            "MCP = Model Context Protocol — think of it as a translator between Claude and your apps.",
-            "",
-            "Available today:",
-            "  Notion: read pages, create entries, update databases",
-            "  Gmail: read, draft, and send emails",
-            "  Google Calendar: check availability, create events",
-            "",
-            "Claude asks for permission before accessing any tool. You approve each action.",
+            ["Notion", "Read pages, create entries, update databases"],
+            ["Gmail", "Read inbox, draft emails, send messages"],
+            ["Google Calendar", "Check availability, create events, find open slots"],
         ],
-        notes="TRAINER'S NOTES: Don't explain the protocol. Say: 'It's a plugin. Claude can now read and write "
-              "to your tools. You approve every action.' Then demo."
+        notes="TRAINER'S NOTES: Don't explain the protocol. Say: 'MCP is a plugin. Claude can now talk to your tools. "
+              "You approve every action — Claude always asks permission first.' Keep it simple, then demo."
+    )
+
+    table_slide(prs,
+        "Three AI risks every consultant needs to know",
+        ["Risk", "What happens", "Real example"],
+        [
+            ["Hallucination", "Claude invents facts, data, or sources", "'The market grew 34%' — made up entirely"],
+            ["Infinite loops", "Claude retries the same failure over and over", "Tries to fix a file 15 times, burns tokens, produces nothing"],
+            ["Unintended actions", "Claude does something you didn't ask for", "You say 'handle the update' — Claude sends the email instead of drafting it"],
+        ],
+        notes="TRAINER'S NOTES: Give each example and let it land. These are not theoretical — they happen. "
+              "Say: 'The hallucination one is the most dangerous for consultants. A made-up number in a client deck "
+              "destroys credibility.' Transition: 'Here's how you prevent each one.'"
     )
 
     content_slide(prs,
-        "Live demo: from Notion page to client email in 60 seconds",
+        "The Sorcerer's Apprentice — define what Claude should NOT do",
+        [
+            "The apprentice told the broom to carry water. Didn't say when to stop.",
+            "Same with Claude: it optimizes for the goal. It doesn't know your boundaries.",
+            "",
+            "Your safety net:",
+            "  Define what NOT to do: 'Draft but do NOT send'",
+            "  Use Plan mode before risky actions — Shift+Tab, review the plan",
+            "  Claude drafts, you decide — always review before approving",
+            "  Least privilege — only approve the permissions Claude asks for",
+        ],
+        notes="TRAINER'S NOTES: The Sorcerer's Apprentice metaphor sticks with people. "
+              "Demo: type a request, press Shift+Tab, show the plan Claude proposes. "
+              "Say: 'This is your preview. If you don't like the plan, change it before Claude acts.' "
+              "Key message: defining constraints is as important as defining the task."
+    )
+
+    content_slide(prs,
+        "What to share with Claude — and what to keep out",
+        [
+            "OK to share:",
+            "  Public company info, your own frameworks, anonymized data",
+            "  Draft copy, general market research, project briefs",
+            "",
+            "NOT OK to share:",
+            "  Client revenue or financials under NDA",
+            "  Raw prospect lists with personal data (PII)",
+            "  Competitive intel under agreement",
+            "  API keys, passwords, tokens — NEVER",
+            "",
+            "When in doubt: anonymize first.",
+        ],
+        notes="TRAINER'S NOTES: Don't read every line. Say: 'Left side = safe. Right side = never. "
+              "The simple rule: if it's under NDA or contains personal data, anonymize it first.' "
+              "Reference the GUIDELINES.md in the repo for the full list. Move on — don't dwell."
+    )
+
+    content_slide(prs,
+        "Live demo: Notion recommendations to Gmail draft — three tools, one conversation",
         [
             "Step 1: 'Pull the project brief for [client] from Notion'",
             "  Claude reads the Notion page",
@@ -1020,183 +1159,188 @@ def build_session_6():
             "Step 2: 'Generate growth recommendations based on this brief'",
             "  Claude generates specific recommendations using the Notion content",
             "",
-            "Step 3: 'Draft a follow-up email to the client with these recommendations'",
-            "  Claude creates a Gmail draft",
+            "Step 3: 'Draft a follow-up email to the client — do NOT send it'",
+            "  Claude creates a Gmail draft. You review before sending.",
             "",
-            "All without leaving Claude Code.",
+            "Three MCPs, one conversation, explicit guardrail on the send action.",
         ],
         notes="TRAINER'S NOTES: This is the big demo. Run it live, step by step. "
-              "The room should see: Notion content pulled in → recommendations generated → email drafted. "
-              "Pause after each step so people can see what happened. "
-              "Principle 1 applies: review the email before sending."
+              "Pause after each step so people see what happened. Emphasize the 'do NOT send' constraint — "
+              "that's the guardrail in action. After the draft appears: 'See? Claude drafted it. I decide whether to send.' "
+              "Principle 1: You Are Responsible."
     )
 
     exercise_slide(prs,
-        "Set up one MCP and run your first connected task (15 min)",
+        "Your first MCP task (10 min)",
         [
-            "MCP settings are pre-configured. Pick ONE to start:",
+            "MCP settings are pre-configured. Pick ONE path:",
             "",
-            "Notion: 'Pull the project page for [client] from Notion",
-            "         and summarize the current status with next steps'",
+            "Path A — Notion:",
+            "  'Pull the project page for [client] from Notion and summarize the status'",
             "",
-            "Gmail: 'Draft a personalized outreach email to a [role] at a [company type]",
-            "        about [topic]'",
+            "Path B — Gmail:",
+            "  'Draft an outreach email to a [role] at [company type] about [topic] — do NOT send'",
             "",
-            "Calendar: 'Check my calendar for next week and find 3 open 30-min slots'",
+            "Path C — Calendar:",
+            "  'Check my calendar for next week and find 3 open 30-minute slots'",
             "",
             "When Claude asks for MCP authorization: approve it.",
         ],
-        notes="TRAINER'S NOTES: Walk around. Most common issue: MCP not connecting. "
-              "Check the settings file. If it doesn't work, pair them with someone whose does. "
-              "The goal is everyone gets at least one MCP working."
+        notes="TRAINER'S NOTES: Walk around. Most common issue: MCP not connecting — check the settings file. "
+              "If someone's MCP doesn't work, pair them with a neighbor whose does. "
+              "The goal: everyone gets at least one MCP working and sees the result."
     )
 
     exercise_slide(prs,
-        "Combine your MCP with a skill (12 min)",
+        "Combine an MCP with a skill (10 min)",
         [
-            "Now chain them together:",
+            "Chain a tool connection with a skill you've already built or used:",
             "",
-            "  'Pull [client] data from Notion → run /icp-builder → save back to Notion'",
+            "  'Pull [client] data from Notion → run /icp-builder → save results back to Notion'",
             "",
-            "  'Run /experiment-brief → draft an email proposing this experiment'",
+            "  'Run /experiment-brief → draft an email proposing this experiment (do NOT send)'",
             "",
-            "  'Run /cold-outreach-sequence → create Gmail drafts for each email'",
+            "  'Check calendar for open slots → draft a meeting invite for [person]'",
             "",
             "This is the power move: Skills + MCPs = automated growth workflows.",
         ],
-        notes="TRAINER'S NOTES: This exercise shows the full vision. If someone manages to chain "
-              "a Notion pull + skill + Gmail draft, celebrate it. "
-              "If people are stuck, help them with the simpler version: just one MCP + one prompt."
+        notes="TRAINER'S NOTES: This exercise shows the full vision. If someone chains Notion + skill + Gmail, celebrate it. "
+              "If people are stuck, help with a simpler version: one MCP + one prompt, no skill needed. "
+              "Watch for anyone sending emails without review — reinforce the guardrail."
     )
 
     close_slide(prs,
-        "Skills + MCPs = automated growth workflows.\nClaude is now a workflow tool, not just a text tool.",
-        "Use Claude + MCP once this week for real work. Note what worked and what didn't.",
+        "Claude is now a workflow tool — connected to your data,\nconstrained by your rules.",
+        "Use Claude + one MCP for a real task this week. Next week: Capstone Build Session — build your Demo Day deliverable.",
         notes="TRAINER'S NOTES: 1-2 people show their MCP + skill combination. "
-              "End with: 'Next week is the build session. You'll create your Demo Day deliverable. "
-              "Think about what recurring task you want to automate — you now have the tools to do it.'"
+              "Preview next week: 'You now have everything — prompts, skills, MCPs, guardrails. "
+              "Next week you build one workflow that saves you 30 minutes a week. Then we demo it in Session 8.'"
     )
 
-    prs.save(os.path.join(OUTPUT_DIR, "session-6-mcps.pptx"))
+    prs.save(os.path.join(OUTPUT_DIR, "session-6-mcps-guardrails.pptx"))
     print("Session 6 done")
 
 
 # ============================================================
-# SESSION 7 — Guardrails + Build Session
+# SESSION 7 — Capstone Build Session
 # ============================================================
 def build_session_7():
     prs = new_prs()
 
     title_slide(prs, 7,
-        "AI Safety, Guardrails + Build Session",
-        "Practical safety rules for growth work with AI agents,\nthen build your Demo Day deliverable.",
-        notes="TRAINER'S NOTES: Two blocks: 10 min safety (don't lecture — make it practical), "
-              "then 27 min of build time. Your job during build time: circulate, help, unblock. "
-              "Everyone should leave with something demo-ready."
+        "Capstone Build Session",
+        "Build something real for Demo Day.\nOne skill or workflow that saves you 30 minutes every week.",
+        notes="TRAINER'S NOTES: This is a working session. Minimal slides, maximum build time. "
+              "Your job: circulate, unblock, coach. Everyone should leave with something pushed to the repo "
+              "and a 3-minute demo rehearsed. Arrive early, have the repo open, know who might need extra help."
     )
 
     scr_slide(prs,
-        "Everyone can build skills, connect MCPs, and push to the shared repo.",
-        "As AI workflows get more powerful, they also get riskier. Claude can hallucinate facts, loop on failed tasks, or take actions you didn't intend. Growth consultants need to know where the guardrails are.",
-        "Today: 10 min on practical AI safety, then full build time for Demo Day.",
-        notes="TRAINER'S NOTES: Don't make safety scary. Make it practical. "
-              "Say: 'You've been using Claude safely for 6 weeks. Now let's make that explicit.'"
+        "You've learned how Claude reasons, how to write prompts, how to use Claude Code, GitHub, skills, and MCPs.",
+        "Tools are only useful if you use them for real work. Knowing how to build a skill is different from having built one that actually saves you time.",
+        "Build one skill or workflow that saves you 30 minutes every week. Demo it next week.",
+        notes="TRAINER'S NOTES: Keep this to 30 seconds. Say: 'You have all the tools. Today you use them. "
+              "By the end of this session, you have something real — pushed, tested, demo-ready.' "
+              "Transition straight to the demo format so people know what they're building toward."
     )
 
     table_slide(prs,
-        "Three things go wrong with AI — learn to spot and prevent each one",
-        ["Risk", "What happens", "Your defense"],
+        "Demo Day format — this is what you're building toward",
+        ["Time", "What you show"],
         [
-            ["Hallucination", "Claude invents facts, data, or sources", "Verify numbers and claims before sharing with clients"],
-            ["Infinite loops", "Claude retries the same failure over and over", "Cancel and rephrase if Claude is stuck"],
-            ["Unintended actions", "Claude does something you didn't ask for", "Use Plan mode. Review before approving."],
+            ["0:00 - 0:30", "State the problem: 'Every week I have to...'"],
+            ["0:30 - 1:30", "Run the skill or workflow live"],
+            ["1:30 - 3:00", "Show the output. Explain what you'd do with it."],
+            ["3:00 - 4:00", "One piece of feedback + one question from the group"],
         ],
-        notes="TRAINER'S NOTES: Give a real example for each: "
-              "Hallucination: 'Claude says your client's market grew 34% — but it made that up.' "
-              "Loops: 'Claude tries to fix a file 15 times, burning tokens, producing nothing.' "
-              "Unintended actions: 'You say handle the update, Claude sends the email instead of drafting it.' "
-              "These are not theoretical — they happen."
+        notes="TRAINER'S NOTES: Show this format and leave it visible throughout the session. "
+              "Say: 'This is what next week looks like. Four minutes, four blocks. "
+              "Your job today is to have something ready to run in that 0:30 - 1:30 window.'"
     )
 
     content_slide(prs,
-        "The Sorcerer's Apprentice: define what Claude should NOT do",
+        "Build something boring that saves you 30 minutes a week",
         [
-            "When you say 'automate X,' Claude optimizes for the goal.",
-            "It doesn't know your boundaries unless you state them.",
+            "Don't build something impressive but useless.",
+            "Build something boring that you'll actually use on Monday.",
             "",
-            "Bad: 'Handle the client update'",
-            "Good: 'Draft a client update but do NOT send it'",
+            "Good examples:",
+            "  A skill that generates client status updates from your notes",
+            "  A workflow that pulls Notion data and drafts a follow-up email",
+            "  A skill that creates experiment briefs in your team's format",
             "",
-            "Your safety net:",
-            "  1. Plan mode before risky actions (Principle 7)",
-            "  2. Claude drafts, you decide (Principle 1)",
-            "  3. Only approve the permissions Claude asks for",
+            "The test: would you run this next week for a real client?",
+            "If yes, build it. If no, pick a different task.",
         ],
-        notes="TRAINER'S NOTES: The Sorcerer's Apprentice metaphor sticks. "
-              "Say: 'The apprentice told the broom to carry water. Didn't say when to stop. Same with Claude.' "
-              "Emphasize: defining constraints is as important as defining the task."
+        notes="TRAINER'S NOTES: This is the most important coaching point. People want to build impressive demos. "
+              "Push them toward useful ones. Say: 'The winning demo next week won't be the fanciest — "
+              "it'll be the one someone actually uses on Monday.' Give 1-2 concrete examples from the team's work."
     )
 
     table_slide(prs,
-        "What to share and what to keep out — practical rules for consultants",
-        ["OK to share", "NOT OK to share"],
+        "Build steps — follow this sequence",
+        ["Step", "Time", "What to do"],
         [
-            ["Public company info", "Client revenue/financials under NDA"],
-            ["Your own frameworks and templates", "Raw prospect lists with PII"],
-            ["Anonymized campaign data", "Competitive intel under agreement"],
-            ["Draft copy and messaging", "Unpublished client pricing"],
-            ["General market research", "API keys, passwords, tokens — NEVER"],
+            ["1. Pick your task", "3 min", "Choose a recurring task you do weekly — be specific"],
+            ["2. Write SKILL.md", "12 min", "Use Claude Code to create the skill. Specify sections, format, output length."],
+            ["3. Test + iterate", "8 min", "Run the skill with real input. Refine instructions based on output."],
+            ["4. Push to repo", "3 min", "git add . && git commit -m 'Add [name] skill' && git push"],
+            ["5. Workflow doc (optional)", "5 min", "If your skill uses MCPs, document the full workflow"],
+            ["6. Prepare demo", "4 min", "Practice your 3-min pitch: problem, run it, show output, explain value"],
         ],
-        notes="TRAINER'S NOTES: Don't read this slide. Say: 'Quick reference. Left column = safe. "
-              "Right column = never. When in doubt, anonymize. Full details in GUIDELINES.md.' Move on."
-    )
-
-    content_slide(prs,
-        "Capstone: build one skill that saves you real time every week",
-        [
-            "Minimum: one skill OR one workflow, pushed to the shared repo",
-            "",
-            "Demo format (3-4 min per person):",
-            "  0:00 - 0:30  State the problem: 'Every week I have to...'",
-            "  0:30 - 1:30  Run the skill or workflow live",
-            "  1:30 - 3:00  Show output, explain what you'd do with it",
-            "  3:00 - 4:00  Group feedback + question",
-            "",
-            "Pick something you actually do every week. If it saves 30 min, that's the demo.",
-        ],
-        notes="TRAINER'S NOTES: Be direct: 'Don't build something impressive but useless. "
-              "Build something boring but saves you 30 minutes every week.' "
-              "Show the build checklist. Then release them to build."
+        notes="TRAINER'S NOTES: Walk through the table quickly. Say: 'Six steps, 35 minutes. "
+              "The most important step is 3 — testing. If you skip testing, your demo will fail next week.' "
+              "Point out step 5 is optional — only for people who are combining skills with MCPs."
     )
 
     exercise_slide(prs,
-        "Build time: create your Demo Day deliverable (27 min)",
+        "Build time (35 min)",
         [
-            "1. Pick your task (2 min) — what growth task do you do most often?",
-            "2. Write or refine your SKILL.md (10 min) — use Claude Code to help",
-            "3. Test it (5 min) — run it, see the output, iterate",
-            "4. Push to repo (3 min) — git add . && git commit && git push",
-            "5. Practice your demo (5 min) — problem, run it, show output, explain value",
+            "Follow the build steps. Use Claude Code to help you.",
             "",
-            "Checklist: task chosen / SKILL.md written / tested / pushed / demo prepared",
+            "Checklist:",
+            "  [ ] Task chosen — specific, recurring, real",
+            "  [ ] SKILL.md written — clear instructions, defined output sections",
+            "  [ ] Tested — ran with real input, output is useful",
+            "  [ ] Pushed — in the shared repo, visible to the team",
+            "  [ ] Demo prepared — can explain problem + show output in 3 minutes",
             "",
             "Stuck? Ask your buddy first, then the facilitator.",
         ],
-        notes="TRAINER'S NOTES: Set a timer. Check in at 10 min: 'Everyone should have a SKILL.md by now.' "
-              "At 20 min: 'Testing time — run your skill, see what happens.' "
-              "At 25 min: 'Push and practice your demo pitch.' "
-              "Common coaching: people write vague SKILL.md files. Push them to be specific about output sections."
+        notes="TRAINER'S NOTES: Set a visible timer. Announce check-ins: "
+              "At 10 min: 'Everyone should have a task picked and be writing their SKILL.md.' "
+              "At 20 min: 'You should be testing now. Run your skill, see what comes out.' "
+              "At 30 min: 'Push your work. Start practicing your demo pitch.' "
+              "Circulate constantly. Most common issue: vague SKILL.md instructions. Coach specificity."
+    )
+
+    exercise_slide(prs,
+        "Buddy demo practice (8 min)",
+        [
+            "Pair up with your buddy.",
+            "",
+            "Round 1 (3 min): You demo to your buddy. Full run: problem, skill, output, value.",
+            "Round 2 (3 min): Your buddy demos to you.",
+            "Round 3 (2 min): Each person gives one specific improvement suggestion.",
+            "",
+            "Focus on: Is the problem clear? Does the output look useful?",
+            "Would you actually use this for client work?",
+        ],
+        notes="TRAINER'S NOTES: Time this strictly. The buddy practice catches issues before Demo Day. "
+              "Common feedback: 'Your problem statement isn't clear enough' or 'The output needs one more section.' "
+              "If someone doesn't have a buddy, pair them with you or create a group of three."
     )
 
     close_slide(prs,
-        "Polish your skill. Practice your 3-minute demo.\nNext week is Demo Day.",
-        "Refine your SKILL.md based on test runs. Come ready to show what you built.",
-        notes="TRAINER'S NOTES: Quick check: 'Hands up if you have something pushed to the repo.' "
-              "Anyone who doesn't → help them push before they leave. "
-              "End with energy: 'Next week, we show what we built. You've earned it.'"
+        "Push before you leave. Demo Day is next week.\nPractice your 3-minute demo once more tonight.",
+        "Refine your SKILL.md based on buddy feedback. Run it one more time with fresh input. Come ready.",
+        notes="TRAINER'S NOTES: Final check: 'Hands up if your skill is pushed to the repo.' "
+              "Anyone who hasn't pushed — help them do it now, before they leave. "
+              "End with energy: 'Next week you show what you built. You have everything you need. "
+              "Practice once more and come ready to run it live.'"
     )
 
-    prs.save(os.path.join(OUTPUT_DIR, "session-7-guardrails-build.pptx"))
+    prs.save(os.path.join(OUTPUT_DIR, "session-7-build.pptx"))
     print("Session 7 done")
 
 
@@ -1208,22 +1352,22 @@ def build_session_8():
 
     title_slide(prs, 8,
         "Demo Day",
-        "Show what you built. Vote on the best. Ship the shared repo.",
-        notes="TRAINER'S NOTES: No theory today. Energy should be high. "
-              "Have the repo open on screen. Keep time strictly — 4 min max per person. "
-              "Set up voting (hand-raise or anonymous). Celebrate at the end."
+        "Show what you built. Vote on the best.\nCelebrate what the team created in 8 weeks.",
+        notes="TRAINER'S NOTES: No theory today. Energy should be high from the start. "
+              "Have the repo open on screen. Set up a visible timer (4 min max per person). "
+              "Prepare voting — hand-raise or anonymous poll. Celebrate loudly at the end."
     )
 
     scr_slide(prs,
-        "Over 7 sessions, the team went from 'what is AI?' to building reusable growth workflows in Claude Code.",
-        "The question is no longer whether AI is useful for growth work — it's whether the team will keep using and building on what they've learned.",
-        "Today: everyone demos their work, we ship the shared repo, and we set up what happens next.",
-        notes="TRAINER'S NOTES: Keep this to 30 seconds. The room wants to demo, not listen. "
-              "Transition: 'Let's see what you built.'"
+        "Eight weeks of learning and building — from 'what is AI?' to reusable growth workflows.",
+        "The bootcamp ends today. The question is whether the team keeps building or lets the skills gather dust.",
+        "Demo your work, celebrate what you built, and set up the team to keep going.",
+        notes="TRAINER'S NOTES: Keep this to 20 seconds. The room wants to demo, not listen. "
+              "Transition immediately: 'Let's see what you built.'"
     )
 
     table_slide(prs,
-        "Demo format: 3-4 minutes per person — keep it tight",
+        "Demo format: 4 minutes per person — keep it tight",
         ["Time", "What you show"],
         [
             ["0:00 - 0:30", "State the problem: 'Every week I have to...'"],
@@ -1231,56 +1375,75 @@ def build_session_8():
             ["1:30 - 3:00", "Show the output. Explain what you'd do with it."],
             ["3:00 - 4:00", "One piece of feedback + one question from the group"],
         ],
-        notes="TRAINER'S NOTES: Time strictly. Use a visible timer. "
-              "If someone goes over, give them a 30-second warning. "
+        notes="TRAINER'S NOTES: Time strictly. Use a visible timer on screen. "
+              "If someone goes over, give a 30-second warning at 3:30. "
               "After each demo, ask the group: 'One thing you'd use or steal from this?' "
-              "Keep energy up between demos."
-    )
-
-    exercise_slide(prs,
-        "Demos (40 min)",
-        [
-            "Each person presents their skill or workflow.",
-            "",
-            "After all demos:",
-            "  Vote: 'Most Useful for Client Work' — which would you actually use tomorrow?",
-            "  Vote: 'Most Creative Workflow' — which surprised you?",
-            "",
-            "Then:",
-            "  Merge all contributions to main branch",
-            "  Final confidence pulse: 1-5 'How confident are you using AI for growth work?'",
-            "  Compare to Session 1 baseline",
-        ],
-        notes="TRAINER'S NOTES: If the group is large (8+), consider splitting into two groups "
-              "for demos to keep time. Voting can be hand-raise or anonymous (Slack poll). "
-              "The confidence pulse comparison is the payoff — show the Session 1 numbers and today's side by side. "
-              "If someone didn't build anything, have them walk through a skill they used and how they'd improve it."
+              "Keep energy up between demos. Applaud each one."
     )
 
     content_slide(prs,
-        "The repo is a living tool — the bootcamp ends, the building doesn't",
+        "Voting: Most Useful for Client Work + Most Creative Workflow",
         [
-            "What's next:",
-            "  Keep using skills in daily work — they're in the repo, ready to go",
-            "  Add new skills whenever you build something reusable",
-            "  Share discoveries in the team channel",
+            "After all demos, two votes:",
             "",
-            "Assign a repo maintainer — one person who reviews and organizes monthly",
+            "Most Useful for Client Work",
+            "  Which skill or workflow would you actually use tomorrow?",
+            "  This is about practical value — boring is good.",
+            "",
+            "Most Creative Workflow",
+            "  Which one surprised you? Which connected tools in a way you didn't expect?",
+            "",
+            "Vote by hand-raise or anonymous poll. Winners get bragging rights.",
+        ],
+        notes="TRAINER'S NOTES: Set up the voting before demos start so people know what to watch for. "
+              "Hand-raise is faster and more fun. Anonymous poll (Slack/Teams) if the group is shy. "
+              "Announce winners with energy. If you have small prizes (stickers, tokens), this is the moment."
+    )
+
+    table_slide(prs,
+        "What we built in 8 weeks",
+        ["Session", "What you learned"],
+        [
+            ["1", "How Claude Thinks"],
+            ["2", "Prompt Engineering + Custom Instructions"],
+            ["3", "Claude Code + CLAUDE.md"],
+            ["4", "GitHub + Shared Repo"],
+            ["5", "Skills: Using + Building"],
+            ["6", "MCPs + Guardrails"],
+            ["7", "Capstone Build Session"],
+            ["8", "Demo Day"],
+        ],
+        notes="TRAINER'S NOTES: Walk through this quickly. Say: 'Look at the distance. Session 1 you were asking "
+              "Claude to write emails. Now you're building reusable workflows that connect to your tools.' "
+              "Run the confidence pulse: 'Rate 1-5: how confident are you using AI for growth work?' "
+              "Compare to Session 1 baseline — show the numbers side by side. That's the payoff."
+    )
+
+    content_slide(prs,
+        "What's next — the bootcamp ends, the building doesn't",
+        [
+            "Keep using skills in daily work — they're in the repo, ready to go",
+            "Add new skills whenever you build something reusable",
+            "Share discoveries in the team channel — what worked, what didn't",
+            "",
+            "Assign a repo maintainer:",
+            "  One person who reviews, organizes, and merges monthly",
+            "  Volunteer or nominate — decide now",
             "",
             "Final question: what's the one thing you'll use from this bootcamp next week?",
         ],
         notes="TRAINER'S NOTES: Walk through the repo on screen one last time. "
-              "'Look at what 8 people built in 8 weeks.' Assign the repo maintainer (volunteer or nominate). "
-              "Go around the room: each person says one sentence about what they'll use. "
-              "End on a high note. Celebrate. This was real work."
+              "'Look at what the team built in 8 weeks.' Assign the repo maintainer — ask for a volunteer, "
+              "or nominate someone. Go around the room: each person says one sentence about what they'll use. "
+              "This closes the loop and creates commitment."
     )
 
     close_slide(prs,
-        "You went from 'what is AI?' to building reusable growth workflows.\nKeep building. Keep sharing.",
+        "You built real tools for real work.\nKeep building. Keep sharing. Keep pushing each other.",
         "",
-        notes="TRAINER'S NOTES: Thank everyone. Mention the repo URL one more time. "
-              "If applicable, mention follow-up resources (Anthropic Academy, team channel). "
-              "Final energy: 'Eight sessions. Real skills. A shared library. Well done.'"
+        notes="TRAINER'S NOTES: Thank everyone by name if the group is small enough. "
+              "Mention the repo URL one more time. Share follow-up resources if applicable (Anthropic Academy, team channel). "
+              "End on energy: 'Eight sessions. Real skills. A shared library you built together. Well done.'"
     )
 
     prs.save(os.path.join(OUTPUT_DIR, "session-8-demo-day.pptx"))

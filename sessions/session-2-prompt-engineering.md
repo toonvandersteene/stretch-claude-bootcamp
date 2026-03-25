@@ -1,20 +1,20 @@
 # Session 2 — Prompt + Context Engineering
 
-**Duration:** 45 minutes
-**Format:** Before/after exercise + context loading test
+**Duration:** 48 minutes
+**Format:** Before/after exercise + custom instructions + context test
 **What you need:** Laptop with access to [claude.ai](https://claude.ai), a real client brief or project document
 
 ---
 
-## Recap + Goal (2 min)
+## Recap + Goal (3 min)
 
-Last week: everyone used Claude for a growth task.
+Homework check: "Who used Claude this week? What did you try?" 2-3 quick shares.
 
-**Goal for today:** learn to write prompts that get consistently good output, and understand why context changes everything.
+**Goal for today:** learn to write prompts that get consistently good output, set up custom instructions, and start saving your best prompts.
 
 ---
 
-## Concept + Demo (8 min)
+## RTCF Framework (8 min)
 
 ### Bad prompt, bad output
 
@@ -39,9 +39,11 @@ Show the output. It is generic and useless. This is what happens without structu
 
 Show the output. It is specific and usable. Same tool, different input, completely different result.
 
-### Context engineering
+---
 
-**The mental model:**
+## Context Engineering (5 min)
+
+**The mental model (callback to Session 1):**
 - The LLM is a CPU
 - Context is RAM
 - You are the OS
@@ -56,7 +58,42 @@ Compare the two side by side. The difference is obvious.
 
 ---
 
-## Guided Exercise (15 min) — Before/After
+## Custom Instructions in Claude Chat (7 min)
+
+### What they are
+
+Custom instructions are persistent rules that Claude follows in every new conversation. You set them once, they apply automatically. No need to repeat yourself at the start of every chat.
+
+### Where to find them
+
+claude.ai → Settings → Custom Instructions (or click your Profile icon → Custom Instructions)
+
+### What to put in them
+
+Think of this as your default briefing to Claude. Include:
+
+- **Your role:** "I am a growth strategist at a B2B consultancy"
+- **Output preferences:** "Use tables over prose. Be direct. No filler."
+- **Recurring context:** "My clients are typically scale-ups with 50-200 employees"
+- **Format rules:** "Always structure output with clear headers and bullet points"
+
+### Live demo
+
+1. Set a custom instruction with the examples above
+2. Start a brand new conversation
+3. Ask Claude a question — show how the output is already tailored without repeating yourself
+
+### Sharing with your team
+
+Custom instructions are just text. Copy them and share via Slack or a shared doc so the whole team starts from a consistent baseline.
+
+### Preview
+
+In Session 3, we will see a more powerful version of this called CLAUDE.md — same idea, but for Claude Code. It lives in your project and applies automatically every time you open a conversation.
+
+---
+
+## Before/After Exercise (12 min)
 
 ### Step 1: Write a bad prompt
 
@@ -78,7 +115,37 @@ Apply the framework. Run it. Compare.
 
 ---
 
-## Open Challenge (12 min) — Context Loading Test
+## Saving Prompts for Reuse (5 min)
+
+### Key insight
+
+Your best prompts are assets. A prompt you wrote once and use every week saves you time every week. Treat them like templates, not throwaway messages.
+
+### How to save
+
+Create a text file — Google Doc, Notion page, or just a plain .md file — with your best prompts organized by task type.
+
+### What to save
+
+The full RTCF prompt + a note about when to use it + what input to provide.
+
+### Template
+
+```
+## [Task Name]
+**When to use:** [situation]
+**Input needed:** [what to paste/provide]
+**Prompt:**
+[your RTCF prompt]
+```
+
+### Preview
+
+In Session 5, we will turn these saved prompts into one-command skills. The prompts you save this week become the raw material.
+
+---
+
+## Context Loading Test (5 min)
 
 ### Part 1: With context
 1. Upload a real client brief or project document to Claude
@@ -92,17 +159,7 @@ Apply the framework. Run it. Compare.
 - How much more specific is the output with context?
 - What details does the context-loaded version include that the other one misses?
 
-**Discussion question:** What does this teach us about how to work with Claude day to day?
-
 **Key insight:** loading context is not optional. It is the difference between generic and useful.
-
----
-
-## Show & Share (5 min)
-
-1-2 people show their before/after prompt comparison.
-
-**Question to ask:** What was the single biggest difference between the bad prompt and the RTCF prompt?
 
 ---
 
@@ -110,15 +167,9 @@ Apply the framework. Run it. Compare.
 
 ### Takeaway
 
-RTCF + context loading = consistently better output. The prompt IS the skill. A good prompt is reusable — write it once, use it every week.
+RTCF + context loading + custom instructions = consistently better output. The prompt is the skill. Custom instructions make your defaults permanent. Saving prompts makes your best work reusable.
 
 ### Homework
 
-Write 3 RTCF prompts for tasks you do weekly. Examples:
-- Experiment brief
-- ICP draft
-- Campaign analysis
-- Ad copy
-- Client update
-
-Save them somewhere accessible. We will use them in later sessions.
+1. **Write and save 3 RTCF prompts** for tasks you do weekly. Keep them somewhere accessible — we use them in later sessions.
+2. **Set up your custom instructions** in claude.ai before next week.

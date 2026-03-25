@@ -4,32 +4,38 @@
 
 | Time | What |
 |------|------|
-| 0:00-0:30 | State the problem: "Every week I have to..." |
-| 0:30-1:30 | Show the skill/workflow running live |
-| 1:30-3:00 | Show the output + explain what you'd do with it |
-| 3:00-4:00 | Group feedback + questions |
-
-## Tips for a Good Demo
-
-- Start with the pain point, not the tool
-- Use a real example (anonymized if needed)
-- Show the output, not the setup
-- Say what you'd change or add next
+| 0:00-0:30 | **Problem:** "Every week I have to..." or "This always takes me..." |
+| 0:30-1:30 | **Run it live.** No slides, no screenshots. |
+| 1:30-3:00 | **Show the output.** Explain what you'd do with it in real work. |
+| 3:00-4:00 | **Feedback + question** from the group. |
 
 ## Voting Categories
 
-- **"Most Useful for Client Work"** — which skill/workflow would you actually use?
-- **"Most Creative Workflow"** — which surprised you with what's possible?
+| Category | Question |
+|----------|----------|
+| Most Useful for Client Work | Which would you actually use tomorrow? |
+| Most Creative Workflow | Which surprised you with what's possible? |
 
-## After Demos
+## What We Built (8 Weeks)
 
-- [ ] Merge all skills to main branch
-- [ ] Final confidence pulse (1-5)
-- [ ] Assign repo maintainer
+| Session | What you learned |
+|---------|-----------------|
+| 1 | How Claude reasons, Chat vs Code, 9 Principles |
+| 2 | RTCF prompts, custom instructions, saving prompts |
+| 3 | Claude Code install, models, plan mode, CLAUDE.md |
+| 4 | GitHub, shared repo, prompt templates |
+| 5 | Using + building skills |
+| 6 | MCPs (Notion, Gmail, Calendar) + guardrails |
+| 7 | Capstone build |
+| 8 | Demo Day |
 
-## What's Next After the Bootcamp
+## What's Next
 
-- Keep using skills in daily work
-- Add new skills when you build something reusable
-- Share discoveries in the team channel
-- Repo maintainer reviews and organizes contributions monthly
+- **Keep using skills** — type `/skill-name` whenever you need one
+- **Add new skills** — same process: folder + SKILL.md + push
+- **Share discoveries** — when you find a better way, tell the team
+- **Repo maintainer** — one person reviews + organizes monthly
+
+## The One Rule
+
+**Claude drafts, you decide.** Always.

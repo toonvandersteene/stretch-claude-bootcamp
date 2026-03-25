@@ -1,6 +1,6 @@
 # Session 4 — GitHub + The Shared Repo
 
-**Duration:** 45 minutes
+**Duration:** 47 minutes
 **Format:** Walkthrough + collaborative exercise
 **What you need:** Laptop with Claude Code installed, GitHub account (create one at [github.com](https://github.com) before the session if you do not have one)
 
@@ -8,7 +8,7 @@
 
 ## Recap + Goal (2 min)
 
-Last week: everyone has Claude Code running.
+Last week: everyone has Claude Code running with a CLAUDE.md file.
 
 **Goal for today:** connect to the shared repo. By the end of this session, everyone has pushed something to it.
 
@@ -87,7 +87,29 @@ git push
 
 **Check:** Open the repo on GitHub in your browser. Does everyone see each other's names appearing?
 
-### Part 2: Create your first prompt template
+### Part 2: Explore the repo structure
+
+Before you add your own content, let's tour what's already here.
+
+In Claude Code, type:
+
+> "Show me the folder structure of this repo and explain what each folder is for"
+
+Key folders:
+
+| Folder | What's in it |
+|--------|-------------|
+| `skills/` | Team skills — reusable commands (SKILL.md files) |
+| `prompts/` | Prompt templates organized by type (strategy, execution, data, client-comms) |
+| `cheatsheets/` | One-page reference per session |
+| `examples/` | Example outputs for reference |
+| `workflows/` | Multi-step workflow documentation |
+
+Also look at `GUIDELINES.md` — the team's rules for what to share and not share with Claude.
+
+"This is the library you're building together. Every template and skill you add makes the whole team faster."
+
+### Part 3: Create your first prompt template
 
 Inside Claude Code, say:
 
@@ -138,6 +160,23 @@ Use Claude Code to write the template. Include:
 
 ---
 
+## Pull + Use a Teammate's Template (5 min)
+
+Everyone has pushed at least one template. Now use someone else's.
+
+```bash
+# Get everyone's latest changes
+git pull
+```
+
+Browse the `prompts/` folder. Pick a template that someone else pushed. Run it in Claude Code — paste the template into Claude with your own input.
+
+**Discussion:** Did the template work for your use case? What would you change?
+
+This is the point: the repo gets more valuable with every contribution.
+
+---
+
 ## Show & Share (5 min)
 
 Browse the repo together — see what everyone pushed.
@@ -163,4 +202,4 @@ Browse the repo this week. Read 3 templates that other people pushed. Think abou
 
 ### What is next
 
-From here, we build on this foundation: custom skills, workflow automation, and connecting Claude to the tools we use every day.
+Next week: we turn your best templates into one-command skills.

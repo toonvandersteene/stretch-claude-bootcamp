@@ -1,7 +1,7 @@
-# Session 6 — MCPs: Connecting Claude to Your Tools
+# Session 6 — MCPs + Guardrails: Connect Claude to Your Tools (Safely)
 
-**Duration:** 45 minutes
-**Goal:** Connect Claude Code to external tools (Notion, Gmail, Calendar) so it can read and write across your stack — not just generate text.
+**Duration:** 48 minutes
+**Goal:** Connect Claude Code to external tools (Notion, Gmail, Calendar), learn the safety rules for using AI in client work, and combine MCPs with skills into real workflows.
 **What participants need:** Claude Code open, MCP settings pre-configured by facilitator, access to at least one connected tool (Notion/Gmail/Calendar).
 
 ---
@@ -9,15 +9,13 @@
 ## Recap + Goal (2 min)
 
 - Last week: everyone built a skill and pushed it to the repo. You can now create reusable commands.
-- Today: you'll connect Claude to your actual tools. Claude goes from "smart text tool" to "tool that works across your stack."
+- Today: we connect Claude to your actual tools AND cover the safety rules for using AI in client work.
 
-> "Until now, Claude could only read and write files. After today, it can read your Notion pages, draft your emails, and check your calendar."
+> "Until now, Claude could only read and write files. After today, it can read your Notion pages, draft your emails, and check your calendar — and you'll know exactly what's safe to hand it."
 
 ---
 
-## Concept + Demo (8 min)
-
-### What are MCPs?
+## What Are MCPs? (5 min)
 
 MCP = Model Context Protocol server. Think of them as **plugins** that let Claude Code read and write to external tools.
 
@@ -31,7 +29,58 @@ MCP = Model Context Protocol server. Think of them as **plugins** that let Claud
 | Gmail | Read, draft, and send emails |
 | Google Calendar | Check availability, create events |
 
-### Live demo — multi-step workflow
+---
+
+## AI Safety + Guardrails (8 min)
+
+Not a compliance lecture. Practical safety rules for growth consultants using AI agents.
+
+### The three things that go wrong with AI
+
+| Risk | What happens | Real example |
+|------|-------------|--------------|
+| **Hallucination** | Claude invents facts, data, or sources that don't exist | "Your client's market grew 34% last year" — except it didn't. Claude made up the number. |
+| **Infinite loops** | Claude keeps trying the same failing approach over and over | Claude attempts to fix a broken file 15 times, burning tokens and producing nothing useful. |
+| **Unintended actions** | Claude does something you didn't mean it to | Claude sends a draft email instead of saving it, or deletes a file while "cleaning up." |
+
+### The Sorcerer's Apprentice Problem
+
+When you tell Claude to "automate X," it optimizes for the goal — not for your boundaries. It doesn't know what it SHOULDN'T do unless you tell it.
+
+**Rule:** Define what Claude should NOT do, not just what it should do. "Generate a client update but do NOT send it" is safer than "handle the client update."
+
+### Your safety net
+
+1. **Plan mode before risky actions** — review what Claude will do before it does it
+2. **Review before sending** — Claude drafts, you decide. Nothing goes to a client without your eyes on it.
+3. **Least privilege** — only approve the permissions Claude needs. If it asks to do something unexpected, say no and ask why.
+
+### What's OK to share with Claude
+
+- Public company info
+- Your own frameworks and templates
+- Anonymized data (no names, no emails)
+- Draft copy and messaging
+- General market research
+
+### What's NOT OK
+
+- Client revenue or financials under NDA
+- Raw prospect lists with PII (emails, phone numbers, addresses)
+- Competitive intel under agreement
+- Unpublished client pricing or deal terms
+- Anything marked confidential
+- **Never paste API keys, passwords, or tokens into any AI tool**
+
+### The golden rule
+
+> **Claude drafts, you decide.** Always review before sending to clients. You are responsible for everything with your name on it.
+
+Full guidelines: see `GUIDELINES.md` in the repo.
+
+---
+
+## Live Demo: Multi-Tool Workflow (5 min)
 
 Watch a workflow that crosses three tools without leaving Claude Code:
 
@@ -42,11 +91,11 @@ Watch a workflow that crosses three tools without leaving Claude Code:
 3. **"Draft a follow-up email to the client with these recommendations"**
    - Claude creates a Gmail draft with the recommendations formatted for the client
 
-**Facilitator talking point:** "Three tools. One conversation. No copy-pasting between tabs. That's what MCPs do."
+**Facilitator talking point:** "Three tools. One conversation. No copy-pasting between tabs."
 
 ---
 
-## Guided Exercise (15 min) — Set Up + First MCP Task
+## Guided Exercise: First MCP Task (10 min)
 
 MCP settings are pre-configured. Everyone picks **one path** to start with.
 
@@ -85,7 +134,7 @@ When Claude asks for MCP authorization: **approve it**. It's asking permission t
 
 ---
 
-## Open Challenge (12 min) — Combine MCP + Skill
+## Combine MCP + Skill (10 min)
 
 Now combine skills (Session 5) with MCPs. This is where it gets powerful.
 
@@ -123,12 +172,12 @@ Now combine skills (Session 5) with MCPs. This is where it gets powerful.
 
 ## Close (3 min)
 
-### Takeaway
+### Capstone preview
 
-MCPs turn Claude from a writing tool into a workflow tool. Skills + MCPs = automated growth workflows that cross your entire stack.
+Next week is build time. Between now and then, think about what recurring task you want to automate. The goal: build something boring that saves you 30 minutes a week.
 
 ### Homework
 
 - Use Claude + an MCP **once this week for real work** (not a test — actual client or project work)
-- Note what worked and what didn't — bring observations to next week's session
-- Next week: guardrails (what's safe to share) + build time for Demo Day
+- Note what worked and what didn't
+- Come to next session with a capstone idea: one task you do every week that Claude could handle

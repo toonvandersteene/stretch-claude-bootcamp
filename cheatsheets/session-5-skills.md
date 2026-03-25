@@ -1,84 +1,57 @@
-# Session 5 — Claude Code Skills
+# Session 5 — Skills: Using + Building
 
-## What is a Skill?
+## What Is a Skill
 
-A reusable command in Claude Code. Type `/skill-name` and Claude follows the instructions in the SKILL.md file.
-
-## How It Works
-
-Any folder with a `SKILL.md` file inside `skills/` becomes a command.
+A folder with a SKILL.md file. Type `/skill-name` in Claude Code → Claude reads the file and follows the instructions.
 
 ```
 skills/
-└── icp-builder/
-    └── SKILL.md    ← this file IS the skill
+└── experiment-brief/
+    └── SKILL.md    ← Claude reads this when you type /experiment-brief
 ```
 
-## How to Use a Skill
-
-```bash
-cd ~/Projects/stretch-claude-bootcamp
-claude
-# then type:
-/icp-builder
-```
+No code. No config. Just a markdown file with clear instructions.
 
 ## Pre-loaded Skills to Try
 
-| Skill | What it does | Input needed |
-|-------|-------------|--------------|
-| `/icp-builder` | Full ICP from company description | Company name + what they sell |
-| `/experiment-brief` | Growth experiment design | One-line hypothesis |
+| Skill | What it does | Try with |
+|-------|-------------|----------|
+| `/icp-builder` | Generates a structured ICP | "B2B SaaS helping mid-market companies automate accounts payable" |
+| `/experiment-brief` | Creates a full experiment brief | "Adding social proof to hero section will increase demo requests" |
 
-## How to Build Your Own Skill
+After running: open the SKILL.md to see how instructions became output.
 
-1. Create a folder: `skills/your-skill-name/`
-2. Create `SKILL.md` inside it
-3. Write instructions for Claude: what to ask the user, what to generate, what format
-4. Push to repo
+## Build Your First Skill
 
-## SKILL.md Template
+In Claude Code:
 
-```markdown
----
-description: One-line description of what this skill does
----
+> "Create a new skill called [name] in the skills/ folder. It should [what it does, what input it needs, what output format]."
 
-# Instructions
+Then test: `/your-skill-name`
 
-Ask the user for: [what input you need]
-
-Then generate:
-1. [Section 1]
-2. [Section 2]
-...
-
-Format: [how to format the output]
+Then push:
+```bash
+git add .
+git commit -m "Add [skill-name] skill"
+git push
 ```
 
-## Instructions vs. Tools
+## Making Skills Consistent
 
-| | Instructions (SKILL.md) | Tool Scripts |
-|---|---|---|
-| **What** | Text telling Claude what to do | Small programs that run exactly |
-| **Good for** | Creative work — drafting, analysis, strategy | Exact tasks — formatting, counting, filtering |
-| **Reliability** | ~80% consistent | 100% consistent |
-| **This bootcamp** | Yes — this is what you'll build | Later — next-level skill |
+- Be specific about output sections, format, and tone
+- Add constraints: "always include exactly 5 bullet points"
+- Include examples of what good output looks like
+- When output is inconsistent → make instructions more specific first
 
-**Rule of thumb:** If the output is inconsistent, make your instructions more specific first.
+## Instructions vs. Tool Scripts
 
-## Skill Ideas
+| Type | Good for | Reliability |
+|------|----------|-------------|
+| **Instructions** (SKILL.md) | Creative tasks — drafting, analysis, strategy | ~80% consistent |
+| **Tool scripts** | Exact tasks — formatting, counting, filtering | 100% consistent |
 
-**For growth strategists:**
-- GTM planner
-- Competitive analysis
-- Channel mix recommender
-- Pirate funnel auditor
-- Customer journey mapper
+For this bootcamp: you write instructions. That's where 90% of the value is.
 
-**For growth engineers:**
-- Ad copy generator (Meta/LinkedIn/Google)
-- Cold outreach sequence
-- Landing page copy scaffold
-- CRO checklist
-- Email campaign builder
+## Homework
+
+Use your skill once this week for real client work. Refine the SKILL.md based on the results.

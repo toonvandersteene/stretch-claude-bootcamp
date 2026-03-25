@@ -1,34 +1,48 @@
-# Session 6 — MCPs (Model Context Protocol)
+# Session 6 — MCPs + Guardrails
 
-## What Are MCPs?
+## What Are MCPs
 
-Plugins that let Claude Code talk to external tools — Notion, Gmail, Calendar, databases, browsers.
+Plugins that let Claude Code read and write to external tools.
 
-Claude Code reads/writes to your tools through MCP servers configured in settings.
-
-## Available MCPs for This Session
+**Skills = WHAT Claude does. MCPs = WHERE Claude accesses data.**
 
 | MCP | What Claude can do |
 |-----|-------------------|
-| Notion | Read pages, create pages, update databases |
-| Gmail | Read emails, draft emails, send emails |
+| Notion | Read pages, create entries, update databases |
+| Gmail | Read, draft, and send emails |
 | Google Calendar | Check availability, create events |
 
-## Setup
+## AI Safety — Three Risks
 
-Settings file will be pre-configured. You just need to authorize when prompted.
+| Risk | What happens | Prevention |
+|------|-------------|------------|
+| **Hallucination** | Claude invents facts or numbers | Always verify claims and data |
+| **Infinite loops** | Claude retries the same failing approach | Watch for repeated attempts, stop it |
+| **Unintended actions** | Claude sends instead of drafts | Define what NOT to do in CLAUDE.md |
 
-## Example Commands to Try
+## Safety Rules
 
-- "Pull the project page for [client] from Notion and summarize the current status"
-- "Draft a follow-up email to [prospect] based on our last conversation about [topic]"
-- "Check my calendar for next week and find 3 open slots for a 30-min client call"
+**Your safety net:**
+1. Plan mode before risky actions
+2. Claude drafts, you decide — review before sending
+3. Least privilege — only approve what's needed
 
-## Combining MCP + Skill
+**OK to share:** Public info, your frameworks, anonymized data, drafts, market research
 
-- "Run /icp-builder for [client], then push the result to their Notion page"
-- "Run /experiment-brief, then draft an email to the client proposing this experiment"
+**NOT OK:** Client financials under NDA, raw prospect lists with PII, competitive intel under agreement, unpublished pricing, anything confidential, API keys/passwords
 
-## Important
+## Combination Ideas
 
-MCPs need authorization on first use. Claude will ask for permission before reading/writing to any tool.
+| MCP + Skill | What it does |
+|-------------|-------------|
+| Notion + `/icp-builder` | Pull client data, generate ICP, save back to Notion |
+| `/experiment-brief` + Gmail | Generate brief, draft client email proposing the experiment |
+| Calendar + Notion | Check meeting schedule, update project page with meeting log |
+
+## When Claude Asks for Permission
+
+Approve it — it's asking your permission to access a tool. This is expected and safe.
+
+## Homework
+
+Use Claude + MCP once this week for real work. Come to Session 7 with your capstone idea.

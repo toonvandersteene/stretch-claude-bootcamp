@@ -1,50 +1,74 @@
 # Session 1 — What is Claude + Why It Matters for Growth
 
-**Duration:** 49 minutes
-**Format:** Demo + hands-on + group challenge
+**Duration:** 48 minutes
+**Format:** Concept + demo + hands-on + group challenge
 **What you need:** Laptop with access to [claude.ai](https://claude.ai)
 
 ---
 
-## Recap + Goal (2 min)
+## Recap + Goal (3 min)
 
 Welcome to the Claude Bootcamp.
 
-**Goal for today:** by the end of this session, everyone has used Claude for a real growth task and sees where it fits in their work.
+**Goal for today:** understand how Claude works, see it in action, and use it for a real growth task.
 
 No prior AI experience needed. We start from zero.
 
+**Confidence survey baseline:** rate 1-5 — "How confident are you using AI for growth work?" Write it down. We measure again at the end of the bootcamp.
+
 ---
 
-## Concept + Demo (12 min)
+## How an LLM Reasons (10 min)
 
-### AI in 2 minutes
+Claude is a large language model (LLM). Here is what that means in plain language.
 
-Claude is a language model. It processes text. It is very good at reading, writing, structuring, and reasoning about text.
+### What happens when you type a prompt
 
-What it is NOT:
-- It does not browse the internet in real-time
-- It can be wrong
-- It works best when you give it clear context
+Claude predicts the next most likely word, one at a time. It does not "think" the way you do. It generates text based on patterns it learned during training. When you ask it a question, it is not retrieving an answer from a database — it is constructing a response word by word, picking whatever comes next most plausibly.
 
-### Live tour
+This is why it is fast at drafting, structuring, and synthesizing. It is also why it can be wrong.
 
-Open [claude.ai](https://claude.ai). Walk through:
-- Starting a new conversation
-- Typing a message
-- Attaching a file (drag and drop or click the paperclip)
+### Context window
 
-### What Claude is good at vs. what it's not
+Claude reads everything in the conversation at once. Your messages, its replies, any files you attached — all of it sits in what is called the context window. More relevant context = better output.
 
-| Good at | Not good at |
-|---------|-------------|
-| Research synthesis | Real-time / live data |
-| Drafting (copy, briefs, emails) | Guaranteed accuracy |
-| Analysis (data, campaigns, funnels) | Accessing your internal tools (yet) |
-| Structuring messy information | Remembering past conversations |
-| Brainstorming and ideation | Making decisions for you |
+Think of it like briefing a smart colleague. If you say "write me a value prop," you get something generic. If you paste the client brief, describe the ICP, and include the competitive landscape, you get something useful. The model does not know what you did not tell it.
 
-### The 9 AI-First Principles
+### No memory between conversations
+
+Every new chat starts from zero. Claude does not remember yesterday's conversation. It does not know what you asked it last week. If context from a previous session matters, paste it in again.
+
+This is by design. It also means you can start clean without worrying about old instructions bleeding in.
+
+### Why it hallucinates
+
+Claude is optimized to produce confident, fluent text. When it does not know something, it does not stop and say "I don't know." It generates plausible-sounding text instead. This is called hallucination.
+
+Practical rule: always verify facts, numbers, quotes, and sources. Claude is a drafter, not a fact-checker. If the output includes a statistic or a claim you did not provide, check it before using it.
+
+### The mental model
+
+> **The LLM is a CPU, context is RAM, you are the OS.**
+
+You decide what goes in (the prompt and context), what comes out (the task and format), and when to reset (new conversation). Claude does the processing. You run the system.
+
+---
+
+## Claude Chat vs. Claude Cowork vs. Claude Code (5 min)
+
+Claude comes in three forms. You do not need all three right now — but knowing they exist helps you pick the right tool later.
+
+| Tool | What it is | Best for | When to use |
+|------|-----------|----------|-------------|
+| Claude Chat (claude.ai) | Web interface, conversation-based | Quick questions, brainstorming, one-off drafts, exploring ideas | You need a quick answer or draft. No setup needed. |
+| Claude Cowork | Claude as a collaborator alongside your documents/IDE | Pair-working on documents, code review, editing alongside you | You are working on a document and want Claude's input in real-time. |
+| Claude Code | Claude in your terminal, working with your files | Multi-step tasks, working with local files, connecting to tools, building reusable skills | You need Claude to work with YOUR stuff — files, folders, integrations. |
+
+**Rule of thumb:** Start with Chat. When you need Claude to work with your files or tools, move to Code. We will use Chat for the first two sessions, then install Code in Session 3.
+
+---
+
+## The 9 AI-First Principles (5 min)
 
 These nine principles will guide everything we do in this bootcamp. Think of them as your operating system for working with AI.
 
@@ -76,7 +100,9 @@ These nine principles will guide everything we do in this bootcamp. Think of the
 
 **Facilitator note:** Print the principles as a one-page reference card. Participants keep this for every session.
 
-### Live demo
+---
+
+## Live Demo (5 min)
 
 1. Paste a messy client brief into Claude
 2. Ask: "Generate a structured ICP with demographics, pain points, and buying triggers"
@@ -86,7 +112,7 @@ These nine principles will guide everything we do in this bootcamp. Think of the
 
 ---
 
-## Guided Exercise (15 min)
+## Guided Exercise (10 min)
 
 Everyone opens [claude.ai](https://claude.ai).
 
@@ -107,7 +133,7 @@ Notice how the second output is better than the first. That is the core skill: i
 
 ---
 
-## Open Challenge (12 min) — Prompt Battle
+## Prompt Battle (8 min)
 
 Everyone gets the same scenario:
 
@@ -127,28 +153,16 @@ Everyone gets the same scenario:
 
 ---
 
-## Show & Share (5 min)
-
-1-2 people share what they generated in the guided exercise.
-
-**Questions to ask:**
-- What surprised you about the output?
-- What would you change before using this with a client?
-
----
-
-## Close (3 min)
+## Close (2 min)
 
 ### Takeaway
 
-Claude is useful right now for growth work. The key is giving it enough context. The better your input, the better the output.
+Claude is useful right now for growth work. Better input = better output. You do not need to be technical to get value from it — you need to be specific.
 
-### Homework (optional)
+### Homework
 
-Use Claude once this week for a real growth task. Screenshot the result — we will share next week.
+Use Claude Chat once this week for a real growth task. Screenshot the result — we will share next week.
 
-### Confidence pulse
+### Next session
 
-Rate 1-5: **"How confident are you using AI for growth work?"**
-
-This is the baseline. We measure again at the end of the bootcamp.
+"Next week: how to write prompts that work every time."

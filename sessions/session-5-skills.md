@@ -62,7 +62,7 @@ But instructions are probabilistic. They work ~80% of the time. For tasks that n
 
 ---
 
-## Guided Exercise (15 min) — Use Existing Skills
+## Guided Exercise (10 min) — Use Existing Skills
 
 Everyone runs two pre-loaded skills. The goal: see how a skill works from the user side, then look under the hood.
 
@@ -106,6 +106,28 @@ Again: look at the output, then open the SKILL.md to see how instructions became
 - What did you notice about the SKILL.md structure?
 - How specific were the instructions vs. how specific was the output?
 - Looking at the SKILL.md: is it instructions (creative judgment) or could parts of it be tool scripts (exact/deterministic)?
+
+---
+
+## Use a Teammate's Skill (5 min)
+
+Pull the latest repo to get everyone's contributions:
+
+```bash
+git pull
+```
+
+Browse the `skills/` folder. If anyone has pushed a skill (from last week or between sessions), pick one and run it:
+
+```
+/skill-name
+```
+
+After running it:
+- Open the SKILL.md to see how it was built
+- Discuss with your buddy: "What would you change to make this more useful?"
+
+If no new skills have been pushed yet, that's fine — you'll build one in the next block and test each other's at the end.
 
 ---
 
